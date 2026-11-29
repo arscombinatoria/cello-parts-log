@@ -107,7 +107,12 @@
 
 ## 開発メモ（Docusaurus 前提）
 
-- Node.js LTS と npm を使用します。
+- Node.js と npm を使用します。Node.js のバージョンは
+  [CI ワークフロー](.github/workflows/ci.yml) の検証対象に合わせます。
+  必要な環境は [README.md](README.md) を参照してください。
+  Node.js を使用した検証の前に `node -v` で実行環境のバージョンを確認し、
+  CI と異なる場合は可能な限り揃えてください。
+  揃えられない場合は、その旨を検証結果に明記します。
 - 依存関係は `npm ci` で復元し、開発サーバーは `npm start` を使用します。
 - Docs は `/docs` 配下に配置し、Front Matter でタイトルやスラッグを設定します。
 - サイトのルート構成は `docs/index.mdx` を参照してください。

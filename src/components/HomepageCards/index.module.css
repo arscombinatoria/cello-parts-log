@@ -58,6 +58,13 @@
 @media screen and (max-width: 600px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+
+  .card {
+    gap: 0.125rem;
+    padding: 0.5rem 0.875rem;
   }
 }
 

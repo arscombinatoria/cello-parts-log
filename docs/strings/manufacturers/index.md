@@ -7,15 +7,19 @@ sidebar_position: 1
 
 > 以下は「メーカー全体の見取り図」です。実際の音色・弾き心地は、楽器個体、弓、松脂、弾き方、部屋の響きで変わります。
 
-| メーカー | 主なチェロ弦シリーズ | メーカー全体の傾向（要約） | 強みが出やすい弦域・用途 | 価格帯の目安 | 詳細 |
-| --- | --- | --- | --- | --- | --- |
-| D'Addario | Prelude / Pro-Arté / Helicore / Kaplan / NS Electric | 価格帯の幅が広く、教育用途から実用機まで選びやすい | 初心者〜中級者、エレクトリック用途 | 低〜中 | [詳細ページ](./strings-manufacturer-daddario.md) |
-| Jargar | Classic / Special / Superior / Evoke / Eccentric | 伝統的スチール系の安定感と、近年の新シリーズ展開 | A/Dの明瞭さ、オーケストラ〜ソロ | 中〜中高 | [詳細ページ](./strings-manufacturer-jargar.md) |
-| Larsen Strings | Aurora / Original / Soloist / Magnacore / Il Cannone / Sovereign | チェロ弦の定番ブランド。複数ラインで性格差を作りやすい | A/Dの定番運用、ソロ向けセットアップ | 中〜高 | [詳細ページ](./strings-manufacturer-larsen.md) |
-| Pirastro | Chromcor / Obligato / Evah Pirazzi / Perpetual ほか | ガット〜合成〜スチールまで選択肢が広い | 音色キャラクター重視、幅広いレベル帯 | 中〜高 | [詳細ページ](./strings-manufacturer-pirastro.md) |
-| Savarez/Corelli | Corelli Solea（New Concept / Corelli Gut は現行未確認） | 公式カタログで Solea の掲載を確認 | スチール系セットの比較 | 中〜中高 | [詳細ページ](./strings-manufacturer-savarez-corelli.md) |
-| Thomastik-Infeld | Alphayue / Dominant / Spirocore / Superflexible / Versum / Rondo | ロープコア系を含む定番群が多く、組み合わせ運用の実績が豊富 | G/Cの定番選択、オーケストラ〜ソロ | 中〜高 | [詳細ページ](./strings-manufacturer-thomastik-infeld.md) |
-| Warchal | Amber / Brilliant | シリーズ数は少なめだが個性が明確 | 温かさと反応性の両立を狙う用途 | 中高 | [詳細ページ](./strings-manufacturer-warchal.md) |
+<div className="strings-comparison-table" role="region" aria-label="メーカー横断比較表" tabIndex={0}>
+
+| メーカー | 主なチェロ弦シリーズ | メーカー全体の傾向（要約） | 強みが出やすい弦域・用途 | 価格帯の目安 |
+| --- | --- | --- | --- | --- |
+| [D'Addario](./strings-manufacturer-daddario.md) | Prelude / Pro-Arté / Helicore / Kaplan / NS Electric | 価格帯の幅が広く、教育用途から実用機まで選びやすい | 初心者〜中級者、エレクトリック用途 | 低〜中 |
+| [Jargar](./strings-manufacturer-jargar.md) | Classic / Special / Superior / Evoke / Eccentric | 伝統的スチール系の安定感と、近年の新シリーズ展開 | A/Dの明瞭さ、オーケストラ〜ソロ | 中〜中高 |
+| [Larsen Strings](./strings-manufacturer-larsen.md) | Aurora / Original / Soloist / Magnacore / Il Cannone / Sovereign | チェロ弦の定番ブランド。複数ラインで性格差を作りやすい | A/Dの定番運用、ソロ向けセットアップ | 中〜高 |
+| [Pirastro](./strings-manufacturer-pirastro.md) | Chromcor / Obligato / Evah Pirazzi / Perpetual ほか | ガット〜合成〜スチールまで選択肢が広い | 音色キャラクター重視、幅広いレベル帯 | 中〜高 |
+| [Savarez/Corelli](./strings-manufacturer-savarez-corelli.md) | Corelli Solea（New Concept / Corelli Gut は現行未確認） | 公式カタログで Solea の掲載を確認 | スチール系セットの比較 | 中〜中高 |
+| [Thomastik-Infeld](./strings-manufacturer-thomastik-infeld.md) | Alphayue / Dominant / Spirocore / Superflexible / Versum / Rondo | ロープコア系を含む定番群が多く、組み合わせ運用の実績が豊富 | G/Cの定番選択、オーケストラ〜ソロ | 中〜高 |
+| [Warchal](./strings-manufacturer-warchal.md) | Amber / Brilliant | シリーズ数は少なめだが個性が明確 | 温かさと反応性の両立を狙う用途 | 中高 |
+
+</div>
 
 ## 表の読み方
 

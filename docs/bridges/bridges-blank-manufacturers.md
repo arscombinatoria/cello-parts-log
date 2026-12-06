@@ -47,7 +47,7 @@ sidebar_position: 3
 
 | グレード | 刻印・識別（例） | 公式・販売店情報に基づく違い（要約） | 位置付け | 参考リンク |
 | --- | --- | --- | --- | --- |
-| D | （販売店でD表記） | 英国ディストリビューターは一部モデルでD Gradeを案内しており、流通上の等級として存在します。公式は4段階があることを述べますが、Dの定義詳細は公開範囲が限られます。 | 学生 | [販売店例（The Sound Post）](https://www.thesoundpost.co.uk/despiau-bridges/) / [Despiau公式](https://www.despiau-chevalets.com/the-bridge.html) |
+| D | （販売店でD表記） | 英国ディストリビューターは一部モデルでD Gradeを案内しており、流通上の等級として存在します。公式は4段階があることを述べますが、参照した公式資料ではDの詳しい定義を確認できていません。 | 学生 | [販売店例（The Sound Post）](https://www.thesoundpost.co.uk/despiau-bridges/) / [Despiau公式](https://www.despiau-chevalets.com/the-bridge.html) |
 | C（1ツリー） | 1-tree stamp | 販売店ではCを1ツリーとして、髄線が弱めになると説明しています。英国ディストリビューターはA/B/C/Dの等級を用いて製品コードを案内しています。 | 標準〜学生 | [販売店例（The Sound Post）](https://www.thesoundpost.co.uk/despiau-bridges/) / [販売店例（Fiddlershop）](https://fiddlershop.com/products/despiau-violin-bridge-vb10-a) |
 | B（2ツリー） | 2-tree stamp | 販売店ではBを2ツリーとして、木目が整い髄線が出ると説明しています。公式は4段階があることは述べますが、各段階の詳細対応は公開範囲が限られます。 | 上位 | [Despiau公式](https://www.despiau-chevalets.com/the-bridge.html) / [販売店例（Fiddlershop）](https://fiddlershop.com/products/despiau-violin-bridge-vb10-a) |
 | A（3ツリー） | 3-tree stamp | 公式は、最上位の駒には3ツリー刻印が付くと説明しています。販売店ではAを3ツリーとして、木目が整い髄線（メイプルの放射組織）が強いと説明しています。 | 最上位 | [Despiau公式](https://www.despiau-chevalets.com/the-bridge.html) / [販売店例（Fiddlershop）](https://fiddlershop.com/products/despiau-violin-bridge-vb10-a) |
@@ -87,13 +87,13 @@ sidebar_position: 3
 
 > 注意: 公式は Bosnian maple（ボスニア産メイプル）の材の自然な多様性に応じて、Student / Master / Royal de Luxe の刻印体系で等級を示すと説明しています。  
 > 注意: 公式は等級により木材のシーズニング期間が変わると説明しており、Studentは最低5年の天然乾燥が明示されています。  
-> 注意: Royal de Luxe はマニュファクチャーラインとして、最良の手選別材を用いる旨がカタログで明示されています。  
+> 注意: 公式カタログによると、マニュファクチャーラインの Royal de Luxe には、手で選別した最良の材が使われます。
 
 | グレード | 刻印・識別（例） | 公式・販売店情報に基づく違い（要約） | 位置付け | 参考リンク |
 | --- | --- | --- | --- | --- |
 | Student | “Teller Germany” + ★（1〜3）など | 公式の刻印資料ではStudentは初心者・学生向けの等級として説明されています。あわせて、ボスニア産メイプルを自社保管場で少なくとも5年間、天然乾燥させる旨が明記されています。★はStudent等級内の品質差（最大3段階）として示されています。 | 入門 | [Teller公式カタログ案内](https://www.teller.de/teller-catalog.html) / [刻印データシート](https://www.teller.de/media/teller_datasheet_stamp.pdf) |
-| Master | “Josef Teller 1891 Germany” + ★（1〜3）など | 公式の刻印資料ではMasterはコンサート/ソリスト向けの等級として説明されています。木材は非常に細かい木目と強い髄線を持つとされ、少なくとも10年間、人工乾燥を用いずに保管・乾燥する旨が明記されています。★は年輪密度や髄線の美しさ等による品質差（最大3段階）として示されています。 | 標準〜上位 | [刻印データシート](https://www.teller.de/media/teller_datasheet_stamp.pdf) / [Teller公式ブリッジ一覧](https://www.teller.de/teller-bridges.html) |
-| Royal de Luxe | “TELLER ROYAL DE LUXE Germany”（楕円刻印）など | 公式の刻印資料ではRoyal de luxeは、この刻印に値する駒が「ごく少数」である旨が説明されています。また、この品質の駒は生産数が限られる旨が明記されています。 | 最上位 | [刻印データシート](https://www.teller.de/media/teller_datasheet_stamp.pdf) / [Teller橋カタログPDF](https://www.teller.de/media/teller_catalog_bridges.pdf) |
+| Master | “Josef Teller 1891 Germany” + ★（1〜3）など | 公式の刻印資料ではMasterはコンサート/ソリスト向けの等級として説明されています。木材は非常に細かい木目と強い髄線を持つとされ、少なくとも10年間、人工乾燥を用いずに保管・乾燥する旨が明記されています。★は年輪密度や髄線の美しさ等による品質差（最大3段階）として示されています。 | 標準〜上位 | [刻印データシート](https://www.teller.de/media/teller_datasheet_stamp.pdf) / [Teller公式の駒一覧](https://www.teller.de/teller-bridges.html) |
+| Royal de Luxe | “TELLER ROYAL DE LUXE Germany”（楕円刻印）など | 公式の刻印資料は、Royal de Luxe の刻印に値する駒は「ごく少数」で、この品質の駒の生産数は限られると説明しています。 | 最上位 | [刻印データシート](https://www.teller.de/media/teller_datasheet_stamp.pdf) / [Tellerの駒カタログ（PDF）](https://www.teller.de/media/teller_catalog_bridges.pdf) |
 
 #### Josef Teller（工程・素材に関する公式説明の要点）
 

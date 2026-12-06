@@ -124,13 +124,13 @@ flowchart TD
 | CECILIA Signature Formula | 高級系・チェロ向けあり | 公式情報あり | メーカーは、少量で明確な反応と豊かで表現力のある音色を得られると説明。 | 同じ弓・弦・環境で、少量塗布時の反応を比較する候補。 |
 | CECILIA SOLO | 高級系・チェロ向けあり | 公式情報あり | メーカーは、強いグリップ、音の遠達性（プロジェクション）、明瞭な発音を重視し、高い弓圧にも対応すると説明。 | 遠達性や発音を重視する場合に、弱音から強音まで同条件で比較。 |
 | CECILIA A Piacere | 高級系・チェロ向けあり | 公式情報あり | メーカーは、SOLOより温かく丸い音色と音のまとまり、中程度のプロジェクションを訴求。柔らかめの弓との相性にも言及。 | 音のまとまりを重視する場合に、同じ弓・弦・環境でSOLOと比較。 |
-| CECILIA Sanctus | 高級系・チェロ向けあり | 公式情報あり | 1つのケーキに2フォーミュラを組み合わせる構造。メーカーは、外周の滑らかで焦点の定まった反応と、柔らかい中心部による強奏時の力強さを訴求。 | 同じ弓・弦・環境で、弓圧を変えたときの反応差を比較する候補。 |
-| CECILIA Artist Reserve Prima | 高級系・チェロ向けあり | 公式情報あり | メーカーは、楽器本来の音色を生かした透明感・明瞭さを訴求。再利用可能な台座に松脂を交換できる構造。 | 音の透明感や明瞭さを重視する場合の比較候補。 |
-| CECILIA Artist Reserve Divinum | 高級系・チェロ向けあり | 公式情報あり | メーカーは、Performance Coreが高い弓圧に応じてグリップと力強さを加え、滑らかな離れと制御を保つと説明。再利用可能な台座に松脂を交換できる構造。 | 弓圧を変えた際の反応やグリップをPrima・Sanctus・SOLOと同条件で比較する候補。 |
+| CECILIA Sanctus | 高級系・チェロ向けあり | 公式情報あり | 1個の松脂に異なる2種類の配合を組み合わせた構造。メーカーは、外周の滑らかで焦点の定まった反応と、柔らかい中心部による強奏時の力強さを訴求。 | 同じ弓・弦・環境で、弓圧を変えたときの反応差を比較する候補。 |
+| CECILIA Artist Reserve Prima | 高級系・チェロ向けあり | 公式情報あり | メーカーは、楽器本来の音色を生かした透明感・明瞭さを訴求。台座を残して松脂部分を交換できる構造。 | 音の透明感や明瞭さを重視する場合の比較候補。 |
+| CECILIA Artist Reserve Divinum | 高級系・チェロ向けあり | 公式情報あり | メーカーは、Performance Coreが高い弓圧に応じてグリップと力強さを加え、滑らかな離れと制御を保つと説明。台座を残して松脂部分を交換できる構造。 | 弓圧を変えた際の反応やグリップをPrima・Sanctus・SOLOと同条件で比較する候補。 |
 
-CECILIAの従来4フォーミュラ（Signature Formula / SOLO / A Piacere / Sanctus）は、[公式コレクション](https://www.ceciliarosincollection.com/collection/)でヴァイオリン・ヴィオラ・チェロ向けとして掲載されています。Artist Reserveはこれらと区別される別ラインで、PrimaとDivinumの2種があり、公式ページは両方にチェロ・ヴィオラ向けを掲げています。メーカーは、使用後などに松脂部分を交換し、台座を再利用できる構造と説明しています。表中の音色・反応・プロジェクションはメーカーの訴求の要約であり、客観的に測定された音響特性を示すものではありません。
+CECILIAの従来の4製品（Signature Formula / SOLO / A Piacere / Sanctus）は、[公式コレクション](https://www.ceciliarosincollection.com/collection/)でヴァイオリン・ヴィオラ・チェロ向けとして掲載されています。Artist Reserveはこれらと区別される別ラインで、PrimaとDivinumの2種があり、公式ページは両方にチェロ・ヴィオラ向けを掲げています。メーカーは、松脂を使い切ったときなどに、台座を残して松脂部分を交換できる構造と説明しています。表中の音色・反応・プロジェクションはメーカーの訴求の要約であり、客観的に測定された音響特性を示すものではありません。
 
-**Artist Reserveの販売情報確認日：2026年11月29日。** 公式ページには2026年10月の発売予定が記載されていますが、正式な発売日や実際の発売日は確認できていません。海外販売店では、House of Rosinが[Prima](https://houseofrosin.com/products/cecilia-artistic-reserve-prima-cello-viola)と[Divinum](https://houseofrosin.com/products/cecilia-artistic-reserve-divinium-cello-viola)を掲載し、各ページにカート追加表示を設けていますが、明示的な在庫表示は確認できませんでした。[FiddlershopのDivinum販売ページ](https://fiddlershop.com/products/cecilia-artist-reserve-divinum-rosin)はチェロ・ヴィオラ用を選択でき、「In stock. Only 1 left」と表示しています。[Sydney String CentreもDivinumを掲載し、カート追加表示](https://www.violins.com.au/collections/cello-rosin/products/cecilia-artist-reserve-divinum-rosin-for-viola-cello)を確認しました。これらは確認時点の各販売店ページの表示であり、継続的な供給や国内流通を示すものではありません。正式な発売日、国内流通、交換用松脂単体の販売状況は未確認です。
+**Artist Reserveの販売情報確認日：2026年11月29日。** 公式ページには発売予定は2026年10月と記載されていますが、実際に発売された日付は確認できていません。海外販売店では、House of Rosinが[Prima](https://houseofrosin.com/products/cecilia-artistic-reserve-prima-cello-viola)と[Divinum](https://houseofrosin.com/products/cecilia-artistic-reserve-divinium-cello-viola)を掲載し、各ページにカート追加表示を設けていますが、明示的な在庫表示は確認できませんでした。[FiddlershopのDivinum販売ページ](https://fiddlershop.com/products/cecilia-artist-reserve-divinum-rosin)はチェロ・ヴィオラ用を選択でき、「In stock. Only 1 left」と表示しています。[Sydney String CentreもDivinumを掲載し、カート追加表示](https://www.violins.com.au/collections/cello-rosin/products/cecilia-artist-reserve-divinum-rosin-for-viola-cello)を確認しました。カートに追加できる表示だけでは在庫の有無は分かりません。これらは確認時点の販売店ページの表示であり、継続的な供給、国内流通、交換用松脂単体の販売状況は未確認です。
 
 ## 弦・楽器別の見方
 
@@ -151,7 +151,7 @@ CECILIAの従来4フォーミュラ（Signature Formula / SOLO / A Piacere / San
 | 滑る/発音が浅い | 弓毛劣化、塗布不足、低温乾燥 | グリップ寄り銘柄を少量追加 |
 | 引っかかり過多 | 塗布過多、湿度上昇、弦表面付着 | 清掃して塗布回数を減らす |
 | 粉が多い | 塗布量、塗布圧、製品特性 | 低粉塵系へ移行して再比較 |
-| 雑音が増えた | 弦の汚れ、弓毛偏摩耗 | セットアップ点検・再毛替え相談 |
+| 雑音が増えた | 弦の汚れ、弓毛偏摩耗 | セットアップの点検・毛替えの相談 |
 
 ## 安全・アレルギー・保管
 
@@ -194,8 +194,8 @@ Petz は[公式製品紹介](https://pk.at/en_GB/kolophonium)で、Soloist は�
 - [Bernardel Rosin（販売店情報例）](https://www.johnsonstring.com/cgi-bin/music/scripts/violin-viola-cello-bernardel-rosin.htm)
 - [Hill Premium Dark Cello（販売店情報例）](https://www.sharmusic.com/products/hill-dark-cello-rosin)
 - [Nyman Cello（販売店情報例）](https://www.concordmusic.com/products/nyman-cello-rosin)
-- [CECILIA Rosin Collection（公式・従来4フォーミュラの説明）](https://www.ceciliarosincollection.com/collection/)
-- [CECILIA Artist Reserve（公式・Prima / Divinum、製品特性と交換可能な台座）](https://www.ceciliarosincollection.com/artist-reserve/)
+- [CECILIA Rosin Collection（公式・従来の4製品の説明）](https://www.ceciliarosincollection.com/collection/)
+- [CECILIA Artist Reserve（公式・Prima / Divinum、製品特性と台座を再利用できる構造）](https://www.ceciliarosincollection.com/artist-reserve/)
 - [CECILIA Artist Reserve Prima（House of Rosin・チェロ/ヴィオラ向け掲載）](https://houseofrosin.com/products/cecilia-artistic-reserve-prima-cello-viola)
 - [CECILIA Artist Reserve Divinum（House of Rosin・チェロ/ヴィオラ向け掲載）](https://houseofrosin.com/products/cecilia-artistic-reserve-divinium-cello-viola)
 - [CECILIA Artist Reserve Divinum（Fiddlershop・チェロ/ヴィオラ向け、在庫表示）](https://fiddlershop.com/products/cecilia-artist-reserve-divinum-rosin)

@@ -91,7 +91,7 @@ sidebar_position: 2
 近年は、エボニー代替として合成素材やコンポジット材の指板も使われています。  
 背景には、エボニー資源の保護、材質の個体差、湿度変化への対策、均質な製品を得たいという需要があります。
 
-Neo-Ebène の Corene は、エボニー代替のコンポジット材です。メーカーは、エボニーに近い外観・感触と、エボニー相当の表面硬度・体積質量を特徴に挙げ、温湿度変化に対する寸法安定性が高いと説明しています。通常の皮膠では接着できず、指板に付属するメーカー指定の可逆性接着剤が必要です。
+Neo-Ebène の Corene は、エボニー代替のコンポジット材です。メーカーは、エボニーに近い外観・感触と、エボニー相当の表面硬度・密度を特徴に挙げ、温湿度変化に対する寸法安定性が高いと説明しています。通常の皮膠では接着できず、指板に付属するメーカー指定の可逆性接着剤が必要です。
 
 V. Richelieu の GaiaTone についても、メーカーはエボニーに近い外観・密度、エボニーよりやや高い硬度、寸法安定性を特徴として説明しています。公式資料によると、従来の皮膠で接着でき、一般的な木工工具で加工できます。チェロ用指板も製品ページに掲載されています。
 
@@ -167,7 +167,7 @@ V. Richelieu の GaiaTone についても、メーカーはエボニーに近い
 
 メーカー公式資料の確認日: 2026年11月11日。
 
-- [Neo-Ebène: Corene Specificities](https://www.mycorene.com/spec-en) — 外観、表面硬度、体積質量、寸法安定性に関するメーカーの説明です。
+- [Neo-Ebène: Corene Specificities](https://www.mycorene.com/spec-en) — 外観、表面硬度、密度、寸法安定性に関するメーカーの説明です。
 - [Neo-Ebène: Corene Usage Guidelines](https://www.mycorene.com/usage-en) — 加工と指定接着剤に関するメーカーの説明です。
 - [V. Richelieu: GaiaTone](https://www.vrichelieu.com/gaiatone) — 素材の特徴と製品の紹介です。
 - [V. Richelieu: Tips on Fitting GaiaTone Fingerboards to Necks](https://www.vrichelieu.com/tips-for-fingerboard-fittings) — 加工、皮膠による接着、指板の寸法に関する説明です。

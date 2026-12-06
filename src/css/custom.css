@@ -45,3 +45,8 @@ a {
 .strings-core-materials td:first-child {
   min-width: 8rem;
 }
+
+.strings-manufacturers th:first-child,
+.strings-manufacturers td:first-child {
+  min-width: 10rem;
+}

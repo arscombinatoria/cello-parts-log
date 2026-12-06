@@ -31,7 +31,7 @@ sidebar_position: 3
 | 暗く落ち着いた音色 | [D'Addario Pro-Arté J59 4/4M][daddario]、[Jargar Superior Medium][jargar] | Pro-Artéは暖かく暗い音、Superiorは濃く暗い音を訴求（[Pro-Arté公式][proarte]・[Superior公式][superior]） | 暗さを求めても弱音の輪郭が残るか |
 | 硬質で鋭い質感 | [Jargar Superior Dolce A/D][jargar] | 公式が鋭さとエッジを説明するA/D。Mediumの暗い音とは分ける（[公式][superior]） | 鋭さが必要な表現に合うか、耳元で刺激が強すぎないか |
 | 柔らかく丸い質感 | [Jargar Superior Medium][jargar]、[Pirastro Evah Pirazzi Gold medium][pirastro] | Superiorは特にG/Cの丸さ、Goldは金属的な鋭さを抑えた音を訴求（[Superior公式][superior]・[Gold公式][gold]） | 丸みと音の区切りを両立できるか |
-| 輪郭が明確 | [Larsen Il Cannone Direct & Focused][larsen]、[D'Addario Helicore H510 4/4M][daddario] | 前者は明瞭な集中、後者は明確なアーティキュレーションを訴求（[Il Cannone公式][cannone]・[Helicore公式][helicore]） | 速い音型の区切り、弱音での明瞭さ |
+| 輪郭が明確 | [Larsen Il Cannone Direct & Focused][larsen]、[D'Addario Helicore H510 4/4M][daddario] | 前者は輪郭の明瞭さ、後者は明確なアーティキュレーションを訴求（[Il Cannone公式][cannone]・[Helicore公式][helicore]） | 速い音型の区切り、弱音での明瞭さ |
 | 滑らかにつながる音 | [Larsen Original Medium][larsen] | 豊かで滑らかな音と暖かさを訴求（[公式][original]） | 弓の返しや移弦で旋律をつなげられるか |
 
 Superior Dolceの「Dolce」は張力区分の名称です。音色を「柔らかい」と分類する根拠にはしません。同様に、明るさや明瞭な輪郭だけで「硬質」とは分類しません。上表は公式の表現を選ぶ手掛かりにしており、硬質さの順序や数値尺度は設けていません。
@@ -42,7 +42,7 @@ Superior Dolceの「Dolce」は張力区分の名称です。音色を「柔ら�
 
 | 求める特性 | 比較候補 | 選定理由 | 試奏で確認する点 |
 | --- | --- | --- | --- |
-| 集中した音 | [Thomastik-Infeld Rondo RO400 medium][thomastik]、[Il Cannone Direct & Focused][larsen] | Rondoは深く集中的な音、Il Cannoneは焦点と明瞭な投射を訴求（[Rondo公式][rondo]・[Il Cannone公式][cannone]） | 離れた位置でも音の芯を聴き取れるか |
+| 集中した音 | [Thomastik-Infeld Rondo RO400 medium][thomastik]、[Il Cannone Direct & Focused][larsen] | Rondoは深く集中的な音、Il Cannoneは音の芯と輪郭がはっきり届くことを訴求（[Rondo公式][rondo]・[Il Cannone公式][cannone]） | 離れた位置でも音の芯を聴き取れるか |
 | 広がり・豊かな響き | [Il Cannone Warm & Broad][larsen]、[Warchal Amber][warchal] | 前者は暖かさと厚み、後者は深さと複雑な音色を訴求（[Il Cannone公式][cannone]・[Amber公式][amber]） | 響きを広げても合奏で輪郭を保てるか |
 | 投射力と音色変化 | [Pirastro Evah Pirazzi Gold medium][pirastro]、[Warchal Brilliant][warchal] | Goldは豊かな倍音と投射力、Brilliantは明るい音色と投射力を訴求（[Gold公式][gold]・[Brilliant公式][brilliant]） | 耳元の音量に加え、離れた位置での旋律の届き方 |
 
@@ -55,7 +55,7 @@ Il Cannoneは名称だけで分類せず、公式本文の音色説明を根拠�
 | 求める特性 | 比較候補 | 選定理由 | 試奏で確認する点 |
 | --- | --- | --- | --- |
 | 速い発音 | [Rondo RO400 medium][thomastik]、[Helicore H510 4/4M][daddario] | いずれも速い弓への反応を訴求（[Rondo公式][rondo]・[Helicore公式][helicore]） | 短い反復音、ppとffでの出だし |
-| 軽い弓圧での発音 | [Evah Pirazzi Gold medium][pirastro]、[Larsen Magnacore Arioso][larsen] | Goldは軽い弓圧でも速い反応、Ariosoはppの容易な反応を訴求（[Gold公式][gold]・[Arioso公式][arioso]） | 弱音の出だしと持続、強奏への移行 |
+| 軽い弓圧での発音 | [Evah Pirazzi Gold medium][pirastro]、[Larsen Magnacore Arioso][larsen] | 各メーカーの説明では、Goldは軽い弓圧でも反応が速く、Ariosoは弱音（pp）でも音を出しやすい（[Gold公式][gold]・[Arioso公式][arioso]） | 弱音の出だしと持続、強奏への移行 |
 | 穏やかな出だしを探す | [Pro-Arté J59 4/4M][daddario] | 公式は穏やかな運弓感を説明。発音が遅いという評価は未確認（[公式][proarte]） | 出だしの角を抑えつつ、必要なタイミングで発音できるか |
 
 材質だけから反応を決めないようにします。合成コアのBrilliantも投射を訴求し、スチール系のAriosoも滑らかな反応を訴求しています（[Brilliant公式][brilliant]・[Arioso公式][arioso]）。「ガットだから遅い」「スチールだから鋭い」と一律に割り当てず、構造の説明は[材質別の比較](./strings-materials.md)も参照してください。
@@ -78,7 +78,7 @@ SoleaはMediumの680Mを出発点とし、Forteの680Fと区別します。確�
 
 | 用途・重視する特性 | 比較候補 | 選定理由 | 試奏で確認する点 |
 | --- | --- | --- | --- |
-| 日常練習：扱いやすさ、調弦の安定、耐久性 | [D'Addario Prelude J1010 4/4M][daddario]、[Larsen Original Medium][larsen] | Preludeは学習用途・耐久性・温湿度への安定、Originalは容易な反応と調弦の早期安定を訴求（[Prelude公式][prelude]・[Original公式][original]） | 練習中の調弦、反復時の負担、使用に伴う反応の変化 |
+| 日常練習：扱いやすさ、調弦の安定、耐久性 | [D'Addario Prelude J1010 4/4M][daddario]、[Larsen Original Medium][larsen] | Preludeは学習用途・耐久性・温湿度への安定を訴求。Originalは発音しやすく、調弦が早く安定するとメーカーが説明（[Prelude公式][prelude]・[Original公式][original]） | 練習中の調弦、反復時の負担、使用に伴う反応の変化 |
 
 日常練習は初学者だけの用途ではありません。本番と同じ弦を使い続け、運弓や音色の感覚を揃える考え方もあります。上記候補の寿命を同条件で比べた結果は未確認のため、耐久性の順位や交換周期は示していません。
 

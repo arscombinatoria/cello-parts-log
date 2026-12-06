@@ -29,3 +29,24 @@ a {
 .strings-style-and-tone-guide td:nth-child(3) {
   min-width: 13rem;
 }
+
+.strings-comparison-table {
+  margin-bottom: var(--ifm-spacing-vertical);
+  overflow-x: auto;
+}
+
+.strings-comparison-table table {
+  display: table;
+  min-width: 42rem;
+  margin-bottom: 0;
+}
+
+.strings-core-materials th:first-child,
+.strings-core-materials td:first-child {
+  min-width: 8rem;
+}
+
+.strings-manufacturers th:first-child,
+.strings-manufacturers td:first-child {
+  min-width: 10rem;
+}

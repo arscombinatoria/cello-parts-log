@@ -12,7 +12,7 @@ Larsen Strings のチェロ弦シリーズを、客観仕様と主観的な音�
 
 - デンマークの弦メーカー
 - Original、Magnacore 系、Il Cannone、Sovereign など複数ラインを展開
-- 発表・発売時期は Sovereign（2026年4月24日発表、公式告知では2026年5月から世界展開）、Aurora（2021年公開）、Il Cannone（2020年リリース）、Magnacore Arioso（2017年フルセット完成）以外は今回確認できた一次資料では未確認
+- 発表・発売時期は Sovereign（2026年4月24日発表、公式告知では2026年5月から世界展開）、Aurora（2021年公開）、Il Cannone（2020年リリース）、Magnacore Arioso（2017年フルセット完成）以外は参照した一次資料では未確認
 
 ## シリーズ一覧（チェロ）
 
@@ -24,8 +24,8 @@ Larsen Strings のチェロ弦シリーズを、客観仕様と主観的な音�
 | --- | --- | --- | --- | --- | --- | --- |
 | Aurora | 入門向け・価格を抑えたシリーズ（2021年公開） | 初心者・アマチュア向け設計 | 素直で扱いやすい方向 | 安定志向 | 初心者・アマチュア | 上位系列とは設計思想が異なる |
 | Original | 定番 | 巻線: A/D = stainless steel flat wire、G/C = tungsten。soft/medium/strong | 明瞭さとまとまりの両立を狙う方向 | 反応が速い | オールラウンド | 張力違いで手触りが変わる |
-| Soloist | 出力重視 | Original 系のソロ志向設定 | 前に出る音像を狙う方向 | 押弦感は強めになりやすい | 独奏 | 発売年は今回確認できず |
-| Magnacore | 上位 | マルチストランド系を含む上位群 | 密度と輪郭の両立志向 | 応答が速い | ソロ〜大編成 | 派生モデルと混同しない |
+| Soloist | 出力重視 | Original 系のソロ志向設定 | 前に出る音像を狙う方向 | 押弦感は強めになりやすい | 独奏 | 発売年は未確認 |
+| Magnacore | 上位 | マルチストランド系を含む上位群 | 密度と輪郭の両立志向 | 反応が速い | ソロ〜大編成 | 派生モデルと混同しない |
 | Magnacore Arioso | 上位派生 | G/C 先行、2017年にフルセット完成。G/C = low tension multi-stranded steel + tungsten、A/D = medium tension solid steel | 歌いやすさを狙う方向 | しなやかさと反応の両立 | 室内楽、歌う旋律 | Magnacore 本流と別設計 |
 | Il Cannone | 上位・プロ向け（2020年） | Direct & Focused / Warm & Broad の2系統、全8本は相互互換 | キャラクター選択型 | 反応と投射力重視 | 独奏、現代的セット | 2系統混在時は全体バランス確認 |
 | Sovereign | プロ・独奏向け（公式説明） | コア: A/D = solid steel、G/C = steel wire。巻線: A/D = stainless steel、G/C = tungsten | 音色の幅と投射力を訴求（公式説明） | medium のみ（仕様）。速い反応を訴求（公式説明） | 上級者・独奏（公式説明） | 楽器・奏法との相性を確認 |

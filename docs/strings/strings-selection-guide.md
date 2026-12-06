@@ -9,7 +9,7 @@ sidebar_position: 4
 
 このページでは、購入する弦を特定し、「何を改善したくて試すのか」を決めるための具体例を紹介します。材質の用語は[材質比較ページ](/strings/materials)、シリーズ間の違いは[メーカー別ページ](/strings/manufacturers)を参照してください。
 
-各例は「組み合わせ・仕様」「メーカーの説明」「選ぶ目的」「試奏で確認する点」の順に記載しています。メーカーによる音色・反応の説明は宣伝を含む設計上の訴求です。選ぶ目的と確認点は比較の提案であり、このページでの試奏結果や音響効果の保証ではありません。使用条件を確認できる経験的評価は今回掲載していません。
+各例は「組み合わせ・仕様」「メーカーの説明」「選ぶ目的」「試奏で確認する点」の順に記載しています。メーカーによる音色・反応の説明は宣伝を含む設計上の訴求です。選ぶ目的と確認点は比較の提案であり、このページでの試奏結果や音響効果の保証ではありません。使用条件を確認できる経験的評価は掲載していません。
 
 採用構成はすべてチェロ用4/4です。Medium / medium などは各メーカーの張力区分を示し、メーカー間で同じ張力を意味しません。押弦や運弓で感じる抵抗は別に確かめます。シリーズ名や Soloist という名称から張力を推定せず、コア・巻線の材質だけで音色や反応を決めつけないようにします。
 
@@ -19,7 +19,7 @@ sidebar_position: 4
 
 部分的な交換では、残す弦と替える弦を決め、改善したい音域に絞って比較できます。A/D と G/C の組み合わせでも、D–G 間の移弦を含めて4弦全体で確かめます。以下の公式説明は個々の製品または元のセットについての説明であり、混合セット全体の効果を示すものではありません。
 
-Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G＝S32、C＝S33）を採用します。[公式技術表][spiro]にはクロム巻き・銀巻きや別の張力区分もあるため、注文時は型番まで確認してください。従来巻線が未指定だった A-1／A-4 も、今回比較用にこの構成を選びました。以前の記述がこの仕様を指していたと確認できたわけではありません。
+Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G＝S32、C＝S33）を採用します。[公式技術表][spiro]にはクロム巻き・銀巻きや別の張力区分もあるため、注文時は型番まで確認してください。
 
 ### 具体例A-1: Jargar Classic A/D + Spirocore G/C
 
@@ -30,7 +30,7 @@ Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G
 
 ### 具体例A-2: Larsen Original A/D + Spirocore Tungsten G/C
 
-- **組み合わせ・仕様**: A/D＝Larsen Original、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][original]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。Original の Soft／Strong や Soloist は今回の構成に含めません。
+- **組み合わせ・仕様**: A/D＝Larsen Original、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][original]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。Original の Soft／Strong や Soloist はこの例に含めません。
 - **メーカーの説明**: [Larsen][original]は Original を豊かで滑らかな音、暖かさ、反応のよさを狙うシリーズと説明しています。
 - **選ぶ目的**: Spirocore G/C を維持しながら、A/D の旋律で求める滑らかさや音色変化を探す候補です。A-1 と低弦の仕様を揃えて比較できます。
 - **試奏で確認する点**: A/D のレガートで弓の返しや移弦をつなげられるか、弱音から強音まで必要な音色変化を付けられるかを確認します。旋律を G線へ移したときも、伴奏と合わせて音量の関係を聴きます。
@@ -111,7 +111,7 @@ Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G
 
 ### 具体例B-7: Jargar Superior set
 
-- **組み合わせ・仕様**: Superior Medium の A＝[JSU41][jsu41]、D＝[JSU42][jsu42]、G＝[JSU43][jsu43]、C＝[JSU44][jsu44]を採用します。公式ショップのセットは [JSU400][jsu400]（併記されている品番は JS700.032.9101）。コアは A/D＝carbon steel、G/C＝spiral core。各単弦の巻線欄は空欄で未確認です。A/D の Dolce／Forte は今回の構成に含めません。
+- **組み合わせ・仕様**: Superior Medium の A＝[JSU41][jsu41]、D＝[JSU42][jsu42]、G＝[JSU43][jsu43]、C＝[JSU44][jsu44]を採用します。公式ショップのセットは [JSU400][jsu400]（併記されている品番は JS700.032.9101）。コアは A/D＝carbon steel、G/C＝spiral core。各単弦の巻線欄は空欄で未確認です。A/D の Dolce／Forte はこの例に含めません。
 - **メーカーの説明**: [公式ショップ][jsu400]は Superior Medium を、濃く暗い音色、音域間の安定性、特に G/C の暖かく丸い音を訴求するセットと説明しています。
 - **選ぶ目的**: Jargar の別シリーズで、低音の音色と音域間のつながりを比較したいときの候補です。Classic からの乗り換えが必ず容易になるとは判断しません。
 - **試奏で確認する点**: G/C で求める丸みと音の区切りを両立できるかを確認します。低音から A/D まで続く旋律で、音色・音量の段差と必要な弓の操作量を記録します。
@@ -165,7 +165,7 @@ Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G
 
 各例のリンクはメーカー公式サイトまたは公式ショップです。仕様は弦別の技術表、音色・反応は製品説明に基づき、販売店の説明や出典のない評判で補っていません。表の空欄は、材質が存在しないことやメーカーが一切公開していないことを意味しません。
 
-Jargar Classic JCL41/42 と Superior JSU41–44 は、公式ショップで型番・Medium・コアを確認できましたが、巻線材は確認できていません。[公式カタログ（2024年版）](https://jargar-strings.com/wp-content/uploads/2024/06/JS-BtC-katalog_04a.pdf)も今回の取得では403となり、内容を再確認できませんでした。購入前にメーカーまたは取扱店へ、該当型番の巻線仕様を確認してください。Rondo の[公式解説PDF](https://www.thomastik-infeld.com/database/2022042717092720406.pdf)も403で取得できなかったため、今回の音響説明は取得できた公式ショップの RO400 の説明に限定しています。
+Jargar Classic JCL41/42 と Superior JSU41–44 は、公式ショップで型番・Medium・コアを確認できましたが、巻線材は確認できていません。[公式カタログ（2024年版）](https://jargar-strings.com/wp-content/uploads/2024/06/JS-BtC-katalog_04a.pdf)も参照できていません。購入前にメーカーまたは取扱店へ、該当型番の巻線仕様を確認してください。Rondo の[公式解説PDF](https://www.thomastik-infeld.com/database/2022042717092720406.pdf)は参照できなかったため、Rondo の音響説明は公式ショップの RO400 の記述に限ります。
 
 [jcl41]: https://shop.thomastik-infeld.com/product-category/orchestral/cello/jargar-classic-violoncello/product/jargar-classic-violoncello-js700-012-1101-jcl41/
 [jcl42]: https://shop.thomastik-infeld.com/product-category/orchestral/cello/jargar-classic-violoncello/product/jargar-classic-violoncello-js700-012-2101-jcl42/

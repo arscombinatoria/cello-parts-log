@@ -96,7 +96,7 @@ FAQは主軸と延長棒を分け、延長棒は標準ステンレスとオプ�
 
 ### 販売情報で確認した候補：Stahlhammer {#stahlhammer}
 
-[販売元GEWAの掲載](https://gewastrings.com/en/product/stahlhammer-cello-endpin-foldable-carbon-fiber-silver/26554)では、カーボン製の角度付き製品について、25度、径11mm、Mediumの長さ27〜47cm・重量125g、交換先端1個付きとされています。これは販売情報で、メーカー自身の現行製品資料は今回十分に確認できなかったため、上の比較表には含めていません。GEWAの自社シリーズとも断定しません。
+[販売元GEWAの掲載](https://gewastrings.com/en/product/stahlhammer-cello-endpin-foldable-carbon-fiber-silver/26554)では、カーボン製の角度付き製品について、25度、径11mm、Mediumの長さ27〜47cm・重量125g、交換先端1個付きとされています。これは販売情報で、メーカー自身の現行製品資料を十分に確認できていないため、上の比較表には含めていません。GEWAの自社シリーズとも断定しません。
 
 特殊型の候補にする場合は、現在供給される型番と材質、長さの測定範囲、ソケット一式の適合、楽器内部への収納、交換部品を販売元と工房で確認してください。
 

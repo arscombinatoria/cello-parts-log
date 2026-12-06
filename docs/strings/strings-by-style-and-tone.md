@@ -44,7 +44,7 @@ Superior Dolceの「Dolce」は張力区分の名称です。音色を「柔ら�
 | --- | --- | --- | --- |
 | 集中した音 | [Thomastik-Infeld Rondo RO400 medium][thomastik]、[Il Cannone Direct & Focused][larsen] | Rondoは深く集中的な音、Il Cannoneは焦点と明瞭な投射を訴求（[Rondo公式][rondo]・[Il Cannone公式][cannone]） | 離れた位置でも音の芯を聴き取れるか |
 | 広がり・豊かな響き | [Il Cannone Warm & Broad][larsen]、[Warchal Amber][warchal] | 前者は暖かさと厚み、後者は深さと複雑な音色を訴求（[Il Cannone公式][cannone]・[Amber公式][amber]） | 響きを広げても合奏で輪郭を保てるか |
-| 投射力と音色変化 | [Pirastro Evah Pirazzi Gold medium][pirastro]、[Warchal Brilliant][warchal] | Goldは倍音と投射、Brilliantは明るく豊かな投射を訴求（[Gold公式][gold]・[Brilliant公式][brilliant]） | 耳元の音量に加え、離れた位置での旋律の届き方 |
+| 投射力と音色変化 | [Pirastro Evah Pirazzi Gold medium][pirastro]、[Warchal Brilliant][warchal] | Goldは豊かな倍音と投射力、Brilliantは明るい音色と投射力を訴求（[Gold公式][gold]・[Brilliant公式][brilliant]） | 耳元の音量に加え、離れた位置での旋律の届き方 |
 
 Il Cannoneは名称だけで分類せず、公式本文の音色説明を根拠にしています。Direct & FocusedとWarm & Broadの8本は混用できる設計ですが、どの組み合わせでも同じ音色バランスになるという保証ではありません（[公式][cannone]）。
 
@@ -98,7 +98,7 @@ Amberは合成コアAと金属コアAを選べます。2026年11月5日に取得
 
 各表の根拠は、リンク先のメーカー公式製品ページまたは公式ショップのチェロ用説明です。型番・張力区分などの仕様と、音色・反応に関する公式説明を分けて使用しています。特にRondoとVersumは、RO400／VE400のセット説明を根拠とし、単弦だけを混ぜた構成の効果には拡張していません。
 
-メーカー別記事には条件が未確認の主観的な目安もあるため、本ガイドでは元の公式資料まで確認できた説明を採用しました。共通条件での実測値、耐久性や投射力の順位、出典・評価条件を確認できる演奏者の比較結果は今回掲載していません。未確認は「メーカーが情報を公開していない」という意味ではありません。
+メーカー別記事には条件が未確認の主観的な目安もあるため、本ガイドでは元の公式資料まで確認できた説明を採用しました。共通条件での実測値、耐久性や投射力の順位、出典・評価条件を確認できる演奏者の比較結果は掲載していません。未確認は「メーカーが情報を公開していない」という意味ではありません。
 
 </div>
 

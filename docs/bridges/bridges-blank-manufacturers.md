@@ -62,14 +62,14 @@ sidebar_position: 3
 ### Milo Stamm Ponticelli（ミロ・スタム）：グレード差
 
 > 注意: 公式ページは「品質クラス（Royal / Premium / Standard / Student）」と価格、モデル、足幅や高さオプションを提示しています。  
-> 注意: 公式ページでは材の選別基準などの詳細が十分に公開されていないため、販売店の説明と公式情報を区別して紹介します。  
+> 注意: 参照した公式チェロ駒ページでは、各品質クラスの材の選別基準などは詳しく確認できません。販売店の説明は、表の後に分けて示します。
 
 | グレード | 刻印・識別（例） | 公式・販売店情報に基づく違い（要約） | 位置付け | 参考リンク |
 | --- | --- | --- | --- | --- |
-| Student | “Student”（公式の品質クラス表記） | 公式のチェロ駒ページではStudentが最も低価格の品質クラスとして掲載されています。材の選別基準などの詳細は、公式ページでは十分に公開されていません。 | 入門 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
-| Standard | “Standard”（公式の品質クラス表記） | 公式のチェロ駒ページではStandardがStudentより高価格で掲載されています。材の選別基準などの詳細は、公式ページでは十分に公開されていません。 | 標準 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
-| Premium | “Premium”（公式の品質クラス表記） | 公式のチェロ駒ページではPremiumがStandard/Studentより高価格で掲載されています。材の選別基準などの詳細は、公式ページでは十分に公開されていません。 | 上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
-| Royal | “Royal”（公式の品質クラス表記） | 公式のチェロ駒ページではRoyalが最上位の品質クラスとして掲載され、Premium/Standard/Studentより高価格です。材の選別基準などの詳細は、公式ページでは十分に公開されていません。 | 最上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Student | “Student”（公式の品質クラス表記） | 公式のチェロ駒ページではStudentが最も低価格の品質クラスとして掲載されています。 | 入門 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Standard | “Standard”（公式の品質クラス表記） | 公式のチェロ駒ページではStandardがStudentより高価格で掲載されています。 | 標準 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Premium | “Premium”（公式の品質クラス表記） | 公式のチェロ駒ページではPremiumがStandard/Studentより高価格で掲載されています。 | 上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Royal | “Royal”（公式の品質クラス表記） | 公式のチェロ駒ページではRoyalが最上位の品質クラスとして掲載され、Premium/Standard/Studentより高価格です。 | 最上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
 
 > 補足（販売店の説明）: 一部販売店はRoyal等級について「長期乾燥」「手選別」「未加工ブランク」などの説明を付与しています。これらは公式発表ではなく、販売店による説明です。（販売店説明例リンク: [Southwest Strings（Milo Stamm bridges の説明例）](https://www.swstrings.com/product/milo-stamm-violin-bridges/)）
 

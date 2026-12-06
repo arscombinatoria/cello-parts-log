@@ -79,10 +79,9 @@ const config = {
         },
         {
           type: 'dropdown',
-          label: 'パーツ一覧',
+          label: '本体パーツ',
           position: 'left',
           items: [
-            {type: 'doc', docId: 'strings/strings', label: '弦'},
             {type: 'doc', docId: 'bridges/bridges', label: '駒'},
             {type: 'doc', docId: 'pegs/pegs', label: 'ペグ'},
             {type: 'doc', docId: 'fingerboards/fingerboards', label: '指板'},
@@ -92,11 +91,19 @@ const config = {
             {type: 'doc', docId: 'saddles/saddles', label: 'サドル'},
             {type: 'doc', docId: 'soundposts/soundposts', label: '魂柱'},
             {type: 'doc', docId: 'tailguts/tailguts', label: 'テールコード'},
-            {type: 'doc', docId: 'bows/bows', label: '弓'},
-            {type: 'doc', docId: 'rosin/rosin', label: '松脂'},
-            {type: 'doc', docId: 'cases/cases', label: 'ケース'},
           ],
         },
+        {
+          type: 'dropdown',
+          label: '弦・弓・松脂',
+          position: 'left',
+          items: [
+            {type: 'doc', docId: 'strings/strings', label: '弦'},
+            {type: 'doc', docId: 'bows/bows', label: '弓'},
+            {type: 'doc', docId: 'rosin/rosin', label: '松脂'},
+          ],
+        },
+        {type: 'doc', docId: 'cases/cases', position: 'left', label: 'ケース'},
         {
           href: 'https://github.com/arscombinatoria/cello-parts-log',
           label: 'GitHub',

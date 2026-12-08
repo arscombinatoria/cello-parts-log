@@ -1,36 +1,38 @@
-const { FlatCompat } = require('@eslint/eslintrc');
 const js = require('@eslint/js');
-
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-  recommendedConfig: js.configs.recommended,
-  allConfig: js.configs.all,
-});
+const react = require('eslint-plugin-react');
+const globals = require('globals');
 
 module.exports = [
   {
     ignores: ['build/', '.docusaurus/', 'node_modules/'],
   },
-  ...compat.config({
-    env: {
-      browser: true,
-      es2021: true,
-      node: true,
-    },
-    parserOptions: {
-      ecmaVersion: 12,
+  js.configs.recommended,
+  {
+    languageOptions: {
+      ecmaVersion: 2021,
       sourceType: 'module',
+      globals: {
+        ...globals.browser,
+        ...globals.node,
+      },
+      parserOptions: {
+        ecmaFeatures: {
+          jsx: true,
+          globalReturn: false,
+        },
+        sourceType: 'module',
+      },
     },
+    plugins: { react },
     settings: {
       react: {
         version: 'detect',
       },
     },
-    extends: ['eslint:recommended', 'plugin:react/recommended'],
-    plugins: ['react'],
     rules: {
+      ...react.configs.flat.recommended.rules,
       'react/react-in-jsx-scope': 'off',
       'react/prop-types': 'off',
     },
-  }),
+  },
 ];

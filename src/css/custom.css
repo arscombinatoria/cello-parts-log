@@ -1,12 +1,31 @@
 :root {
-  --ifm-color-primary: #b9732f;
-  --ifm-color-primary-dark: #a4662a;
-  --ifm-color-primary-darker: #955a25;
-  --ifm-color-primary-darkest: #804c1f;
-  --ifm-color-primary-light: #c9833b;
-  --ifm-color-primary-lighter: #d19247;
-  --ifm-color-primary-lightest: #d9a253;
+  --ifm-color-primary: #89501c;
+  --ifm-color-primary-dark: #7b4819;
+  --ifm-color-primary-darker: #744418;
+  --ifm-color-primary-darkest: #603814;
+  --ifm-color-primary-light: #97581f;
+  --ifm-color-primary-lighter: #9e5c20;
+  --ifm-color-primary-lightest: #b26824;
   --ifm-font-family-base: 'Noto Sans JP', system-ui, -apple-system, Segoe UI, sans-serif;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #e6a563;
+  --ifm-color-primary-dark: #e19445;
+  --ifm-color-primary-darker: #df8c36;
+  --ifm-color-primary-darkest: #bf7220;
+  --ifm-color-primary-light: #ebb681;
+  --ifm-color-primary-lighter: #edbe90;
+  --ifm-color-primary-lightest: #f4d7bc;
+}
+
+.theme-doc-markdown :is(p, td, dd, li:not([class]), li[class='']) a:not(.hash-link) {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+:root[data-theme='light'] .navbar__search kbd {
+  color: var(--ifm-color-emphasis-800);
 }
 
 a {

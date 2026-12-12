@@ -36,3 +36,11 @@
 
 適用範囲と編集規約はリポジトリルートの [AGENTS.md](../../AGENTS.md) を参照してください。
 スキルの文章表現上の規則よりリポジトリ固有の規約を優先します。更新は必要時に手動で行い、その時点の最新リビジョン、参照先、ライセンスを再確認して本記録を更新します。自動更新は行いません。
+
+## UI 監査用スキル
+
+[Impeccable 4.13.8](https://github.com/pbakaus/impeccable/tree/d5d8b7526ed8818e8715ae446ed60dc3d949c900/.agents/skills/impeccable)（d5d8b7526ed8818e8715ae446ed60dc3d949c900）の Codex 版を収録しました。[Apache-2.0](impeccable/LICENSE) と [第三者の権利表記](impeccable/NOTICE.md) を同梱しています。更新時は同じディレクトリと権利表記を取得し、差分と実行スクリプトを確認して、この記録を更新します。
+
+Codex での自動選択を避けるため、各スキルの agents/openai.yaml に allow_implicit_invocation を false とする設定を追加しました。更新時もこの設定を維持します。
+
+Impeccable の reference 内の extract.md、harden.md、optimize.md は行末の空白と末尾の空行を整理しました。実行時に専用エンジンがない場合、ランチャーは対応版のダウンロードとチェックサムの照合を行います。

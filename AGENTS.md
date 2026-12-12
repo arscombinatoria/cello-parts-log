@@ -73,3 +73,7 @@
 - 依存関係は `npm ci` で復元し、開発サーバーは `npm start` を使用します。
 - Docs は `/docs` 配下に配置し、Front Matter でタイトルやスラッグを設定します。
 - サイトのルート構成は `docs/index.mdx` を参照してください。
+
+## デザイン監査
+
+監査を依頼されたときは [DESIGN.md](DESIGN.md) を基準に、[Impeccable](.agents/skills/impeccable/SKILL.md) の `$impeccable audit` で実装を、`$impeccable critique` で使いやすさを確認します。広い画面と狭い画面、ライトとダークで確認し、再現条件、利用者への影響、優先度、修正規模を報告します。未確認の項目は区別し、監査だけの依頼ではファイルを変更しません。

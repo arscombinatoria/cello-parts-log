@@ -4,7 +4,7 @@ const globals = require('globals');
 
 module.exports = [
   {
-    ignores: ['build/', '.docusaurus/', 'node_modules/'],
+    ignores: ['build/', '.docusaurus/', 'node_modules/', '.agents/skills/impeccable/**'],
   },
   js.configs.recommended,
   {

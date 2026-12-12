@@ -7,6 +7,8 @@ sidebar_position: 1
 
 > 以下は「メーカー全体の見取り図」です。実際の音色・弾き心地は、楽器個体、弓、松脂、弾き方、部屋の響きで変わります。
 
+画面が狭いときは、表を横にスクロールすると、弦の傾向や用途、価格帯を確認できます。
+
 <div className="strings-comparison-table strings-manufacturers" role="region" aria-label="メーカー横断比較表" tabIndex={0}>
 
 | メーカー | 主なチェロ弦シリーズ | メーカー全体の傾向（要約） | 強みが出やすい弦域・用途 | 価格帯の目安 |

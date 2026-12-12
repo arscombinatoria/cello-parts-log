@@ -50,3 +50,27 @@ a {
 .strings-manufacturers td:first-child {
   min-width: 10rem;
 }
+
+/* 固定列の隣に比較内容を読める幅が残るときだけ、行の見出しを残す。 */
+@media (min-width: 390px) and (max-width: 740px) {
+  .strings-manufacturers,
+  .strings-style-and-tone-guide table {
+    --row-label-width: 7.5rem;
+    scroll-padding-inline-start: var(--row-label-width);
+  }
+
+  :is(.strings-manufacturers, .strings-style-and-tone-guide) :is(th, td):first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    min-width: var(--row-label-width);
+    max-width: var(--row-label-width);
+    overflow-wrap: anywhere;
+    background-color: var(--ifm-background-surface-color);
+    box-shadow: 1px 0 var(--ifm-table-border-color);
+  }
+
+  :is(.strings-manufacturers, .strings-style-and-tone-guide) tbody tr:nth-child(even) td:first-child {
+    background-color: var(--ifm-color-emphasis-100);
+  }
+}

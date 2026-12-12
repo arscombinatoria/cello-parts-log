@@ -1,0 +1,8 @@
+{
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "サブメニューを開く"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "サブメニューを閉じる"
+  }
+}

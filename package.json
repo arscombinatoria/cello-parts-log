@@ -5,6 +5,7 @@
   "scripts": {
     "start": "docusaurus start",
     "build": "docusaurus build",
+    "postbuild": "node scripts/system-info-alias.mjs",
     "serve": "docusaurus serve",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

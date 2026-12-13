@@ -120,6 +120,7 @@ const config = {
         {
           title: 'リソース',
           items: [
+            {label: 'システム情報', to: '/system-info'},
             {
               label: 'GitHub',
               href: 'https://github.com/arscombinatoria/cello-parts-log',

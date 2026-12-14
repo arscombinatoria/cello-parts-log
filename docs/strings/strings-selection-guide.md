@@ -7,61 +7,63 @@ displayed_sidebar: stringsSidebar
 sidebar_position: 4
 ---
 
-このページでは、購入する弦を特定し、「何を改善したくて試すのか」を決めるための具体例を紹介します。材質の用語は[材質比較ページ](/strings/materials)、シリーズ間の違いは[メーカー別ページ](/strings/manufacturers)を参照してください。
+今の弦で変えたい点から、試奏する組み合わせを選びます。低音だけを変えたいときは高音弦を残し、4弦のつながりを見直したいときは同じシリーズのセットも試してみましょう。
 
-各例は「組み合わせ・仕様」「メーカーの説明」「選ぶ目的」「試奏で確認する点」の順に記載しています。メーカーによる音色・反応の説明は宣伝を含む設計上の訴求です。選ぶ目的と確認点は比較の提案であり、このページでの試奏結果や音響効果の保証ではありません。使用条件を確認できる経験的評価は掲載していません。
+候補を絞るには、[目的別の選び方](#迷ったらここから)か[比較表](#比較表最初に試す候補)から各例に進んでください。「選ぶ目的」と「試奏で確認する点」は比較の提案です。「メーカーの説明」には宣伝を含むため、実際の音色や反応はご自身の楽器で確かめてください。
 
-採用構成はすべてチェロ用4/4です。Medium / medium などは各メーカーの張力区分を示し、メーカー間で同じ張力を意味しません。押弦や運弓で感じる抵抗は別に確かめます。シリーズ名や Soloist という名称から張力を推定せず、コア・巻線の材質だけで音色や反応を決めつけないようにします。
+以下はすべてチェロ用4/4の例です。Medium はメーカーごとの張力区分で、同じ表記でも張力は異なる場合があります。Soloist などの製品名から張力を推測せず、型番と仕様を確認し、押弦や運弓の抵抗は試奏で比べます。
 
-公式情報の確認日は2026年11月4日です。Jargar Classic／Superior の巻線は未確認のため、該当例に確認できた型番と不足情報を併記しています。
+材質の用語は[材質比較ページ](/strings/materials)、シリーズの違いは[メーカー別ページ](/strings/manufacturers)を参照してください。公式情報の確認日は2026年11月4日です。Jargar Classic と Superior の巻線材は未確認です。
 
 ## 異なるシリーズの弦を組み合わせる例と考え方
 
 部分的な交換では、残す弦と替える弦を決め、改善したい音域に絞って比較できます。A/D と G/C の組み合わせでも、D–G 間の移弦を含めて4弦全体で確かめます。以下の公式説明は個々の製品または元のセットについての説明であり、混合セット全体の効果を示すものではありません。
 
-Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G＝S32、C＝S33）を採用します。[公式技術表][spiro]にはクロム巻き・銀巻きや別の張力区分もあるため、注文時は型番まで確認してください。
+A-1〜A-4は、G/Cを Spirocore のタングステン巻き・medium（G＝S32、C＝S33）に揃え、高音側を替えて比べる例です。[公式技術表][spiro]にはクロム巻き・銀巻きや別の張力区分もあるため、注文時は型番まで確認してください。
 
 ### 具体例A-1: Jargar Classic A/D + Spirocore G/C
 
-- **組み合わせ・仕様**: A＝[Jargar Classic JCL41][jcl41]、D＝[JCL42][jcl42]、ともに Medium・carbon steel core。両弦の巻線材は公式ショップの Outer material 欄が空欄で未確認です。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。
-- **メーカーの説明**: [Jargar のチェロ用紹介][jargar]は Classic Medium を暖かく開放的な歌う音と、焦点のある音として説明しています。
 - **選ぶ目的**: 現在の Classic A/D を残して低弦を替える、または A-2 と同じ G/C にして高音側の違いを比較する候補です。この組み合わせ全体の音響的な優位性を示す比較資料は未確認です。
 - **試奏で確認する点**: G/C で狙う輪郭を出せるかを、短い音の立ち上がりと持続音で確認します。D–G をまたぐ同じフレーズで音量や音色の段差も聴き、低弦だけの改善で判断しないようにします。
+- **メーカーの説明**: [Jargar のチェロ用紹介][jargar]は Classic Medium を暖かく開放的な歌う音と、焦点のある音として説明しています。
+- **組み合わせ・仕様**: A＝[Jargar Classic JCL41][jcl41]、D＝[JCL42][jcl42]、ともに Medium・carbon steel core。両弦の巻線材は公式ショップの Outer material 欄が空欄で未確認です。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。
 
 ### 具体例A-2: Larsen Original A/D + Spirocore Tungsten G/C
 
-- **組み合わせ・仕様**: A/D＝Larsen Original、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][original]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。Original の Soft／Strong や Soloist はこの例に含めません。
-- **メーカーの説明**: [Larsen][original]は Original を豊かで滑らかな音、暖かさ、反応のよさを狙うシリーズと説明しています。
 - **選ぶ目的**: Spirocore G/C を維持しながら、A/D の旋律で求める滑らかさや音色変化を探す候補です。A-1 と低弦の仕様を揃えて比較できます。
 - **試奏で確認する点**: A/D のレガートで弓の返しや移弦をつなげられるか、弱音から強音まで必要な音色変化を付けられるかを確認します。旋律を G線へ移したときも、伴奏と合わせて音量の関係を聴きます。
+- **メーカーの説明**: [Larsen][original]は Original を豊かで滑らかな音、暖かさ、反応のよさを狙うシリーズと説明しています。
+- **組み合わせ・仕様**: A/D＝Larsen Original、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][original]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。Original の Soft／Strong や Soloist はこの例に含めません。
 
 ### 具体例A-3: Larsen Soloist A/D + Spirocore Tungsten G/C
 
-- **組み合わせ・仕様**: A/D＝Larsen Soloist、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][soloist]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。Soloist A/D の Soft／Strong ではなく Medium を採用します。
-- **メーカーの説明**: [Larsen][soloist]は Soloist の投射力、焦点、音量と、暖かく滑らかな音を訴求しています。
 - **選ぶ目的**: A-2 の Original A/D で旋律の届き方に課題があるとき、G/C を揃えたまま Soloist A/D を比較します。両方が Medium でも同じ張力・同じ抵抗感とは扱いません。
 - **試奏で確認する点**: 同じフレーズを離れた位置で聴いてもらい、旋律の輪郭を確認します。強奏で音のつぶれや雑音が増えないか、同時に pp の発音と持続を保てるかも確かめます。
+- **メーカーの説明**: [Larsen][soloist]は Soloist の投射力、焦点、音量と、暖かく滑らかな音を訴求しています。
+- **組み合わせ・仕様**: A/D＝Larsen Soloist、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][soloist]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。Soloist A/D の Soft／Strong ではなく Medium を採用します。
 
 ### 具体例A-4: Versum Solo A/D + Spirocore G/C
 
-- **組み合わせ・仕様**: A＝Versum Solo VES41、D＝VES42、各 medium・carbon steel core／multialloy 巻き（[公式技術表][versum-solo]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。通常の Versum A/D とは別製品です。
-- **メーカーの説明**: [公式ショップ][ves-shop]は Versum Solo の4弦セット VES400 について、多様な音色と強い投射力を訴求しています。これは A/D と Spirocore を混ぜた構成の説明ではありません。
 - **選ぶ目的**: Spirocore G/C を使い続けながら、高音側の音色の幅を見直すための比較候補です。セットの説明が A/D だけの交換でも実現するかは未確認です。
 - **試奏で確認する点**: A/D で弓速・接点を変え、弱音と強音で必要な音色を選び分けられるかを確認します。D–G の移弦では、音量だけでなく発音のタイミングを揃えられるかも比較します。
+- **メーカーの説明**: [公式ショップ][ves-shop]は Versum Solo の4弦セット VES400 について、多様な音色と強い投射力を訴求しています。これは A/D と Spirocore を混ぜた構成の説明ではありません。
+- **組み合わせ・仕様**: A＝Versum Solo VES41、D＝VES42、各 medium・carbon steel core／multialloy 巻き（[公式技術表][versum-solo]）。G＝Spirocore S32、C＝S33、各 medium・spiral core／タングステン巻き（[公式技術表][spiro]）。通常の Versum A/D とは別製品です。
 
 ### 具体例A-5: Jargar Classic A/D + Larsen Magnacore Arioso G/C
 
-- **組み合わせ・仕様**: A＝[Jargar Classic JCL41][jcl41]、D＝[JCL42][jcl42]、各 Medium・carbon steel core。巻線材は公式ショップの空欄のため未確認です。G/C＝Magnacore Arioso、各 multi-stranded steel core／タングステン巻き。Larsen は G/C を low tension と説明しています（[公式弦別仕様・説明][arioso]）。通常の Magnacore Medium とは区別します。
-- **メーカーの説明**: [Larsen][arioso]は Arioso G/C を、音量を保ちながら低張力化し、低音域で容易な反応を狙った弦と説明しています。Classic Medium の説明は [A-1](#具体例a-1-jargar-classic-ad--spirocore-gc)を参照してください。
 - **選ぶ目的**: Classic A/D を維持し、低弦の運弓時の抵抗や発音を見直したいときの候補です。A-1 と比較し、低張力という設計説明が自身の弾きやすさにつながるかを確かめます。
 - **試奏で確認する点**: G/C の pp が少ない力で発音し、そのまま持続できるかを確認します。強いアタックでも必要な輪郭・音量が得られるかを併せて聴き、抵抗感の軽さだけで決めないようにします。
+- **メーカーの説明**: [Larsen][arioso]は Arioso G/C を、音量を保ちながら低張力化し、低音域で容易な反応を狙った弦と説明しています。Classic Medium の説明は [A-1](#具体例a-1-jargar-classic-ad--spirocore-gc)を参照してください。
+- **組み合わせ・仕様**
+  - A/D は [Jargar Classic JCL41][jcl41] と [JCL42][jcl42]。ともに Medium・carbon steel core で、巻線材は未確認です。
+  - G/C は Magnacore Arioso（multi-stranded steel core／タングステン巻き）。[Larsen][arioso] はこの2本を low tension と説明しています。通常の Magnacore Medium とは区別してください。
 
 ### 具体例A-6: Larsen Original A/D + Thomastik Rondo G/C
 
-- **組み合わせ・仕様**: A/D＝Larsen Original、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][original]）。G＝Rondo RO43、C＝RO44、各 medium・spiral core／タングステン・クロム巻き（[公式技術表][rondo]）。Rondo Gold は採用していません。
-- **メーカーの説明**: Original の説明は [A-2](#具体例a-2-larsen-original-ad--spirocore-tungsten-gc)を参照してください。[公式ショップ][rondo-shop]は Rondo の4弦セット RO400 に速い弓への反応と集中的な音を訴求しています。G/C のみを混ぜた場合の説明ではありません。
 - **選ぶ目的**: Original A/D を残し、A-2 の低弦とは別の構成で発音と弦間のつながりを比較します。Rondo セットの説明は比較のきっかけであり、この混合構成の反応改善を裏付けるものではありません。
 - **試奏で確認する点**: G/C の短い反復音や速いパッセージで、発音が遅れず音の区切りを出せるかを確認します。D–G の往復でも同じテンポと音量を保てるか、A-2 と比べます。
+- **メーカーの説明**: Original の説明は [A-2](#具体例a-2-larsen-original-ad--spirocore-tungsten-gc)を参照してください。[公式ショップ][rondo-shop]は Rondo の4弦セット RO400 に速い弓への反応と集中的な音を訴求しています。G/C のみを混ぜた場合の説明ではありません。
+- **組み合わせ・仕様**: A/D＝Larsen Original、各 Medium・solid steel core／ステンレス鋼巻き（[公式弦別仕様][original]）。G＝Rondo RO43、C＝RO44、各 medium・spiral core／タングステン・クロム巻き（[公式技術表][rondo]）。Rondo Gold は採用していません。
 
 ## 同シリーズで揃える場合のおすすめと利点
 
@@ -69,59 +71,63 @@ Spirocore の G/C は、以下の4例ともタングステン巻き・medium（G
 
 ### 具体例B-1: Versum set
 
-- **組み合わせ・仕様**: 通常の Versum、全弦 medium。A＝VE41、D＝VE42 は carbon steel core／multialloy 巻き。G＝VE43、C＝VE44 は spiral core／タングステン・クロム巻き。セットは VE400 です（[公式技術表][versum]）。Versum Solo VES400 とは区別します。
-- **メーカーの説明**: [公式ショップ][ve-shop]は VE400 を暖かく甘い音色と、弾きやすさを特徴とするセットと説明しています。
 - **選ぶ目的**: 4弦を一つの構成に揃え、音色の暖かさと日常の弾きやすさをまとめて比較したいときの候補です。
 - **試奏で確認する点**: 普段の曲の弱音の旋律と細かい伴奏音型を4弦で弾き、必要な音色と発音を両立できるかを確認します。移弦のたびに弓の操作を大きく変える必要がないかも記録します。
+- **メーカーの説明**: [公式ショップ][ve-shop]は VE400 を暖かく甘い音色と、弾きやすさを特徴とするセットと説明しています。
+- **組み合わせ・仕様**: 通常の Versum、全弦 medium。A＝VE41、D＝VE42 は carbon steel core／multialloy 巻き。G＝VE43、C＝VE44 は spiral core／タングステン・クロム巻き。セットは VE400 です（[公式技術表][versum]）。Versum Solo VES400 とは区別します。
 
 ### 具体例B-2: Larsen Aurora set
 
-- **組み合わせ・仕様**: A/D/G/C＝Aurora、全弦 Medium・solid steel core。巻線は A/D＝ステンレス鋼、G/C＝タングステンです（[公式弦別仕様][aurora]）。Strong ではなく Medium、分数サイズ用ではなく4/4を採用します。
-- **メーカーの説明**: [Larsen][aurora]は初心者・アマチュア向けに弾きやすさを訴求し、Medium を柔軟で反応のよい感触を狙う選択肢と説明しています。
 - **選ぶ目的**: 日常の練習で発音や運弓の負担を見直すため、メーカーが学習用途を挙げるセットを試す候補です。上位モデルとの音量の優劣はここでは判断しません。
 - **試奏で確認する点**: 普段の練習時間で、弱音の出だし、弓の返し、移弦を無理なく繰り返せるかを確認します。強奏も試し、音量を出そうとして余分な力が必要にならないかを記録します。
+- **メーカーの説明**: [Larsen][aurora]は初心者・アマチュア向けに弾きやすさを訴求し、Medium を柔軟で反応のよい感触を狙う選択肢と説明しています。
+- **組み合わせ・仕様**: A/D/G/C＝Aurora、全弦 Medium・solid steel core。巻線は A/D＝ステンレス鋼、G/C＝タングステンです（[公式弦別仕様][aurora]）。Strong ではなく Medium、分数サイズ用ではなく4/4を採用します。
 
 ### 具体例B-3: Larsen Magnacore Arioso set
 
-- **組み合わせ・仕様**: A/D＝Magnacore Arioso、medium tension・solid steel core／ステンレス鋼巻き。G/C＝Magnacore Arioso、low tension・multi-stranded steel core／タングステン巻き（[公式弦別仕様・説明][arioso]）。A/D と G/C の区分は異なり、4弦すべてが低張力という意味ではありません。
-- **メーカーの説明**: [Larsen][arioso]は A/D に焦点のある歌う音と pp の反応、G/C に音量を保ちながらの低張力化と容易な反応を訴求しています。
 - **選ぶ目的**: A-5 の低弦に加え、高音側も Arioso に揃えて弱音とレガートを比較する候補です。セット全体を通常の Magnacore の低張力版として選ばないようにします。
 - **試奏で確認する点**: A/D の pp の出だしと高いポジションのレガートを確認します。G/C へ旋律を移しても音の持続や強弱を保てるか、A-5 から替える場合は高音側の抵抗感も記録します。
+- **メーカーの説明**: [Larsen][arioso]は A/D に焦点のある歌う音と pp の反応、G/C に音量を保ちながらの低張力化と容易な反応を訴求しています。
+- **組み合わせ・仕様**: A/D＝Magnacore Arioso、medium tension・solid steel core／ステンレス鋼巻き。G/C＝Magnacore Arioso、low tension・multi-stranded steel core／タングステン巻き（[公式弦別仕様・説明][arioso]）。A/D と G/C の区分は異なり、4弦すべてが低張力という意味ではありません。
 
 ### 具体例B-4: Thomastik Rondo set
 
-- **組み合わせ・仕様**: Rondo RO400、全弦 medium。A＝RO41、D＝RO42 は carbon steel core／multialloy 巻き。G＝RO43、C＝RO44 は spiral core／タングステン・クロム巻き（[公式技術表][rondo]）。A は Rondo Experience RO41XP ではなく RO41。Rondo Gold とも区別します。
-- **メーカーの説明**: [公式ショップ][rondo-shop]は RO400 を、深く集中的な音、各強弱での速い弓への反応、投射力を訴求するセットと説明しています。
 - **選ぶ目的**: 離れた場所での旋律の明瞭さと、強弱を変えたときの反応を4弦で比較したいときの候補です。
 - **試奏で確認する点**: 同じフレーズを pp と ff で弾き、音の出だしと輪郭を離れた聴取位置で確認します。必要な音色変化を付けられるか、強奏で雑音が増えないかも聴きます。
+- **メーカーの説明**: [公式ショップ][rondo-shop]は RO400 を、深く集中的な音、各強弱での速い弓への反応、投射力を訴求するセットと説明しています。
+- **組み合わせ・仕様**: Rondo RO400、全弦 medium。A＝RO41、D＝RO42 は carbon steel core／multialloy 巻き。G＝RO43、C＝RO44 は spiral core／タングステン・クロム巻き（[公式技術表][rondo]）。A は Rondo Experience RO41XP ではなく RO41。Rondo Gold とも区別します。
 
 ### 具体例B-5: Pirastro Perpetual set
 
-- **組み合わせ・仕様**: Perpetual の標準 Medium Set（333020）を採用します。全弦 medium（仕様表では Mittel）。A＝333120、D＝333220 は steel core／クロム鋼巻き。G＝333320、C＝333420 は rope core／タングステン巻き（[公式 OPTIONS 表][perpetual]）。Soloist Medium、Edition、Cadenza、G/C の Strong は含めません。
-- **メーカーの説明**: [Pirastro][perpetual]は標準 Medium Set を、基音を重視する G/C と明瞭で輝かしい A/D、同社らしい暖かさを狙う構成と説明しています。
 - **選ぶ目的**: 低音の基音の聴こえ方と高音の明瞭さを、4弦の組み合わせとして比較したいときの候補です。
 - **試奏で確認する点**: G/C の持続音で求める音の芯が聴こえるか、A/D の旋律が伴奏の中で明瞭かを確認します。D–G の同じ音型を録音し、音域を移したときの音色差も判断します。
+- **メーカーの説明**: [Pirastro][perpetual]は標準 Medium Set を、基音を重視する G/C と明瞭で輝かしい A/D、同社らしい暖かさを狙う構成と説明しています。
+- **組み合わせ・仕様**: Perpetual の標準 Medium Set（333020）を採用します。全弦 medium（仕様表では Mittel）。A＝333120、D＝333220 は steel core／クロム鋼巻き。G＝333320、C＝333420 は rope core／タングステン巻き（[公式 OPTIONS 表][perpetual]）。Soloist Medium、Edition、Cadenza、G/C の Strong は含めません。
 
 ### 具体例B-6: Pirastro Evah Pirazzi Gold set
 
-- **組み合わせ・仕様**: チェロ用 Evah Pirazzi Gold（335020）、全弦 medium（仕様表では Mittel）。A＝335120、D＝335220 は steel core／クロム鋼巻き。G＝335320、C＝335420 は steel rope core／タングステン巻きです（[公式仕様][gold]）。通常の Evah Pirazzi、ガット弦の Gold、特殊な延長 C線とは区別します。
-- **メーカーの説明**: [Pirastro][gold]は豊かな倍音と投射力、軽い弓圧でも pp から ff まで速い反応を訴求しています。
 - **選ぶ目的**: 弱い弓の接触でも発音を保ち、レガートで音色を変えたいときに比較する候補です。
 - **試奏で確認する点**: pp の出だしと弓の返しで音が途切れないか、接点・弓速を変えて必要な色彩を出せるかを確認します。クレッシェンドで強音までつなげたときの音の芯も聴きます。
+- **メーカーの説明**: [Pirastro][gold]は豊かな倍音と投射力、軽い弓圧でも pp から ff まで速い反応を訴求しています。
+- **組み合わせ・仕様**: チェロ用 Evah Pirazzi Gold（335020）、全弦 medium（仕様表では Mittel）。A＝335120、D＝335220 は steel core／クロム鋼巻き。G＝335320、C＝335420 は steel rope core／タングステン巻きです（[公式仕様][gold]）。通常の Evah Pirazzi、ガット弦の Gold、特殊な延長 C線とは区別します。
 
 ### 具体例B-7: Jargar Superior set
 
-- **組み合わせ・仕様**: Superior Medium の A＝[JSU41][jsu41]、D＝[JSU42][jsu42]、G＝[JSU43][jsu43]、C＝[JSU44][jsu44]を採用します。公式ショップのセットは [JSU400][jsu400]（併記されている品番は JS700.032.9101）。コアは A/D＝carbon steel、G/C＝spiral core。各単弦の巻線欄は空欄で未確認です。A/D の Dolce／Forte はこの例に含めません。
-- **メーカーの説明**: [公式ショップ][jsu400]は Superior Medium を、濃く暗い音色、音域間の安定性、特に G/C の暖かく丸い音を訴求するセットと説明しています。
 - **選ぶ目的**: Jargar の別シリーズで、低音の音色と音域間のつながりを比較したいときの候補です。Classic からの乗り換えが必ず容易になるとは判断しません。
 - **試奏で確認する点**: G/C で求める丸みと音の区切りを両立できるかを確認します。低音から A/D まで続く旋律で、音色・音量の段差と必要な弓の操作量を記録します。
+- **メーカーの説明**: [公式ショップ][jsu400]は Superior Medium を、濃く暗い音色、音域間の安定性、特に G/C の暖かく丸い音を訴求するセットと説明しています。
+- **組み合わせ・仕様**：Superior Medium のセットは [JSU400][jsu400]（併記品番 JS700.032.9101）。各弦の巻線材は未確認です。
+  - A＝[JSU41][jsu41]、D＝[JSU42][jsu42] は carbon steel core。Dolce／Forte と区別します。
+  - G＝[JSU43][jsu43]、C＝[JSU44][jsu44] は spiral core。
 
 ### 具体例B-8: D'Addario Kaplan set
 
-- **組み合わせ・仕様**: Kaplan KS510 4/4M、全弦 Medium。A＝KS511 は solid steel core／チタン巻き、D＝KS512 は solid steel core／ニッケル巻き、G＝KS513、C＝KS514 は stranded steel core／タングステン巻きです（[公式製品ページ][kaplan]・[弦別張力表の CORE/WINDING 欄][kaplan-chart]）。単弦も4/4Mを選び、表にある L／H と区別します。
-- **メーカーの説明**: [D'Addario][kaplan]は豊かで複雑な音色と、多様な音色を保ちながら強い弓圧に対応する設計を説明しています。
 - **選ぶ目的**: 強奏時の音のつぶれや雑音が課題で、弓への反応と音色変化を比較したいときの候補です。
 - **試奏で確認する点**: 普段使う強奏の範囲で、音の芯を保ち、雑音を増やさず音量を変えられるかを確認します。続けて pp を弾き、弱音の発音・持続と左手の負担も比較します。
+- **メーカーの説明**: [D'Addario][kaplan]は豊かで複雑な音色と、多様な音色を保ちながら強い弓圧に対応する設計を説明しています。
+- **組み合わせ・仕様**：[Kaplan KS510 4/4M][kaplan]。単弦も全弦 Medium（4/4M）を選びます。[弦別張力表の CORE/WINDING 欄][kaplan-chart]で芯材と巻線を確認できます。
+  - A＝KS511 と D＝KS512 は solid steel core。A はチタン巻き、D はニッケル巻きです。
+  - G＝KS513 と C＝KS514 は stranded steel core／タングステン巻きです。
 
 ## 比較表（最初に試す候補）
 

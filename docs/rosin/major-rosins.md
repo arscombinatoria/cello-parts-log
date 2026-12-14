@@ -81,7 +81,7 @@ flowchart TD
 
 ## 製品比較（チェロ向け）
 
-> 注記: 「公式情報」はメーカー側の明示事項、「販売店情報ベース」は販売ページ中心の情報です。原料の種類と詳細な処方の確認状況は区別します。音色・演奏感の公式説明も、共通条件での実測・比較評価とは区別します。
+> 「公式情報」はメーカーが公表した内容、「販売店情報ベース」は主に販売店が掲載した内容です。原料名が分かっても、配合の詳細は非公開の場合があります。音色や演奏感に関するメーカーの説明は、各製品を同じ条件で測定した結果ではありません。
 
 ### 1) チェロ向け（専用設計を優先）
 
@@ -130,9 +130,18 @@ Pirastro Cellisto・Cello と Kolstein Supreme Cello の詳しい配合は、参
 | CECILIA Artist Reserve Prima | 高級系・チェロ向けあり | 公式情報あり | メーカーは、楽器本来の音色を生かした透明感・明瞭さを訴求。台座を残して松脂部分を交換できる構造。 | 音の透明感や明瞭さを重視する場合の比較候補。 |
 | CECILIA Artist Reserve Divinum | 高級系・チェロ向けあり | 公式情報あり | メーカーは、Performance Coreが高い弓圧に応じてグリップと力強さを加え、滑らかな離れと制御を保つと説明。台座を残して松脂部分を交換できる構造。 | 弓圧を変えた際の反応やグリップをPrima・Sanctus・SOLOと同条件で比較する候補。 |
 
-CECILIAの従来の4製品（Signature Formula / SOLO / A Piacere / Sanctus）は、[公式コレクション](https://www.ceciliarosincollection.com/collection/)でヴァイオリン・ヴィオラ・チェロ向けとして掲載されています。Artist Reserveはこれらと区別される別ラインで、PrimaとDivinumの2種があり、公式ページは両方にチェロ・ヴィオラ向けを掲げています。メーカーは、松脂を使い切ったときなどに、台座を残して松脂部分を交換できる構造と説明しています。表中の音色・反応・プロジェクションはメーカーの訴求の要約であり、客観的に測定された音響特性を示すものではありません。
+#### CECILIAのラインと選び方
 
-**Artist Reserveの販売情報確認日：2026年11月29日。** 公式ページには2026年10月の発売予定が記載されていますが、実際の発売日は確認できていません。海外販売店では、House of Rosinが[Prima](https://houseofrosin.com/products/cecilia-artistic-reserve-prima-cello-viola)と[Divinum](https://houseofrosin.com/products/cecilia-artistic-reserve-divinium-cello-viola)を掲載し、各ページにカート追加表示を設けていますが、明示的な在庫表示は確認できませんでした。[FiddlershopのDivinum販売ページ](https://fiddlershop.com/products/cecilia-artist-reserve-divinum-rosin)はチェロ・ヴィオラ用を選択でき、「In stock. Only 1 left」と表示しています。[Sydney String CentreもDivinumを掲載し、カート追加表示](https://www.violins.com.au/collections/cello-rosin/products/cecilia-artist-reserve-divinum-rosin-for-viola-cello)を確認しました。カートに追加できる表示だけでは在庫の有無は分かりません。これらは確認時点の販売店ページの表示であり、継続的な供給、国内流通、交換用松脂単体の販売状況は未確認です。
+[公式コレクション](https://www.ceciliarosincollection.com/collection/)の Signature Formula、SOLO、A Piacere、Sanctus には、それぞれチェロ向けがあります。別ラインの [Artist Reserve](https://www.ceciliarosincollection.com/artist-reserve/) は Prima と Divinum の2種類です。どちらにもチェロ・ヴィオラ向けがあり、台座を再利用して松脂部分を交換できます。
+
+発音の明瞭さを比べたい場合は Prima と SOLO を、弓圧を変えたときの弦の捉え方を比べたい場合は Divinum と Sanctus を、同じ弓と弦で試してみましょう。
+
+#### Artist Reserveの販売状況（2026年11月29日確認）
+
+公式ページの発売予定は2026年10月です。実際の発売日、国内での取り扱い、継続的な供給、交換用松脂だけの販売状況は未確認です。
+
+- [Fiddlershop](https://fiddlershop.com/products/cecilia-artist-reserve-divinum-rosin)では Divinum のチェロ・ヴィオラ用を選択でき、在庫表示は「In stock. Only 1 left」でした。
+- House of Rosin の [Prima](https://houseofrosin.com/products/cecilia-artistic-reserve-prima-cello-viola) と [Divinum](https://houseofrosin.com/products/cecilia-artistic-reserve-divinium-cello-viola)、[Sydney String Centre の Divinum](https://www.violins.com.au/collections/cello-rosin/products/cecilia-artist-reserve-divinum-rosin-for-viola-cello) にはカートに追加するボタンがありました。この表示だけでは在庫の有無は分かりません。
 
 ## 弦・楽器別の見方
 

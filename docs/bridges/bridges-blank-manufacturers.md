@@ -16,10 +16,10 @@ sidebar_position: 3
 | --- | --- | --- | --- | --- |
 | Aubert Lutherie（オベール・リューテリエ） | フランス（ミルクール） | Mirecourt / Luxe / De Luxe など（刻印・ラインで区別） | French / Belgian、No.18系など | 流通量が多く入手性が高いので、まず定番として選びやすい。天然乾燥と天然由来の処理で音響特性の向上をうたう。 |
 | Chevalets Despiau（デスピオー） | フランス（ジモン／オクシタニー） | 4段階（最高位は「3ツリー刻印」） | French / Belgian、Supérieur など | 伝達速度、明瞭度、音量、倍音の豊かさに焦点を当てた説明があり、上位グレードほど選別が厳しい。 |
-| Milo Stamm Ponticelli（ミロ・スタム） | 本拠地未確認（公式規約の返送先：セルビア・Indjija）※ | Student / Standard / Premium / Royal（公式の4品質クラス） | B / B1 / D / F / F1 / H / H1 / H2 / K / M など（公式掲載の形状モデル。品質クラスとは別軸） | ラインが複数あり、予算に応じて段階選択しやすい。取扱店の型番・在庫が比較的多く、同じ工房でグレードを比較しやすい。 |
+| Milo Stamm Ponticelli（ミロ・スタム） | 未確認※ | Student / Standard / Premium / Royal（公式の4品質クラス） | B / B1 / D / F / F1 / H / H1 / H2 / K / M など（公式掲載の形状モデル。品質クラスとは別軸） | 同じ形状・寸法で品質クラスごとの価格を比較できます。 |
 | Josef Teller（ヨーゼフ・テラー） | ドイツ（ブーベンロイト） | Student / Master、最上位は Manufacture line「Royal de Luxe」 | German / French / Belgian、Bausch / Tourte など（モデル数が多い） | ボスニア産メイプルの手選別と自然乾燥（化学処理を避ける方針）を明示している。モデル体系が広く、楽器個体や目的に合わせて選択肢を作りやすい。 |
 
-※ Milo Stamm の表に記載した住所は、[公式利用規約](https://www.milostamm.com/e_agb.htm)に返送先として掲載された住所です。この住所は、本拠地やすべての製品の製造地を示すものではありません。[公式チェロ駒ページ](https://www.milostamm.com/violoncello.htm)と同規約では製造国が明示されていないため、製造国は「未指定」とします。
+※ Milo Stamm の[公式利用規約](https://www.milostamm.com/e_agb.htm)にあるセルビアの住所は返送先です。[公式チェロ駒ページ](https://www.milostamm.com/violoncello.htm)と同規約からは、本拠地と製造国を特定できません。
 
 ## メーカー別のグレード差
 
@@ -61,27 +61,23 @@ sidebar_position: 3
 
 ### Milo Stamm Ponticelli（ミロ・スタム）：グレード差
 
-> 注意: 公式ページは「品質クラス（Royal / Premium / Standard / Student）」と価格、モデル、足幅や高さオプションを提示しています。  
-> 注意: 参照した公式チェロ駒ページでは、各品質クラスの材の選別基準などは詳しく確認できません。販売店の説明は、表の後に分けて示します。
+Milo Stamm のチェロ駒は、同じ「Standard」でも、品質クラスを指す場合と高さを指す場合があります。価格を比べるときは、まずモデルと寸法を揃えます。
+
+公式ページには4つの品質クラスと価格が掲載されています。各クラスで木材をどう選別するかは明記されていません。
 
 | グレード | 刻印・識別（例） | 公式・販売店情報に基づく違い（要約） | 位置付け | 参考リンク |
 | --- | --- | --- | --- | --- |
-| Student | “Student”（公式の品質クラス表記） | 公式のチェロ駒ページではStudentが最も低価格の品質クラスとして掲載されています。 | 入門 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
-| Standard | “Standard”（公式の品質クラス表記） | 公式のチェロ駒ページではStandardがStudentより高価格で掲載されています。 | 標準 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
-| Premium | “Premium”（公式の品質クラス表記） | 公式のチェロ駒ページではPremiumがStandard/Studentより高価格で掲載されています。 | 上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
-| Royal | “Royal”（公式の品質クラス表記） | 公式のチェロ駒ページではRoyalが最上位の品質クラスとして掲載され、Premium/Standard/Studentより高価格です。 | 最上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Student | “Student”（公式の品質クラス表記） | 4クラスで最も低価格 | 入門 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Standard | “Standard”（公式の品質クラス表記） | Student より高く、Premium より低い | 標準 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Premium | “Premium”（公式の品質クラス表記） | Standard より高く、Royal より低い | 上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
+| Royal | “Royal”（公式の品質クラス表記） | 4クラスで最も高価格 | 最上位 | [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm) |
 
 > 補足（販売店の説明）: 一部販売店はRoyal等級について「長期乾燥」「手選別」「未加工ブランク」などの説明を付与しています。これらは公式発表ではなく、販売店による説明です。（販売店説明例リンク: [Southwest Strings（Milo Stamm bridges の説明例）](https://www.swstrings.com/product/milo-stamm-violin-bridges/)）
 
 #### Milo Stamm（モデル体系と仕様の区別）
 
-- 公式チェロ駒ページには、B / B1 / D / F / F1 / H / H1 / H2 / K / M など複数のモデルが掲載されています。モデルは形状差であり、品質クラス（Royal等）とは別軸です。
-- 公式チェロ駒ページには、足幅（例: 88/90/92/94/96/98）や高さ（Standard/Low等）のオプションが併記されています。これらは仕様差であり、品質クラスとは別軸です。
-
-#### Milo Stamm（所在地・表記に関する注記）
-
-- 公式利用規約には、返送先住所として Zmaj Jovina 185a, 22320 Indjija, Serbien が掲載されています。この住所は、本拠地やすべての製品の製造地を示すものではありません。公式チェロ駒ページと同規約では製造国が明示されていないため、製造国は「未指定」とします。
-  （この注記の根拠リンク: [Milo Stamm公式利用規約](https://www.milostamm.com/e_agb.htm) / [Milo Stamm公式（Cello）](https://www.milostamm.com/violoncello.htm)）
+- **形状**は B / B1 / D / F / F1 / H / H1 / H2 / K / M などのモデル記号で区別します。
+- **寸法**には足幅（88 / 90 / 92 / 94 / 96 / 98 など）と高さ（Standard / Low など）の選択肢があります。
 
 ### Josef Teller（ヨーゼフ・テラー）：グレード差
 

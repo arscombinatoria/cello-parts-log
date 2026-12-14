@@ -9,9 +9,9 @@ sidebar_position: 3
 
 ## 概要
 
-チェロ用エンドピンの購入・試奏候補を、メーカー・ブランドごとの製品構成から探すためのページです。材質、棒の構造、径、ソケット（楽器側の固定部品）との適合、交換方式を比較します。市場シェアや売上の順位を示すものではなく、すべての製品を網羅した一覧でもありません。
+棒だけを交換する場合は、今のソケット（楽器側の固定部品）に合う径の製品から選びます。ソケットごと替える場合は、楽器への取り付け条件も工房に確認してください。
 
-同じメーカーでも、モデル、材質、中空／ソリッド、重量、径などで条件が異なります。メーカー名だけで音質は判断できません。音響・演奏感について報告されている違いや試奏条件は、[材質別の比較](./endpins-materials.md)を参照してください。
+比較表には、メーカーごとの代表的な製品を掲載しています。同じメーカーでも、棒の材質、中空かソリッドか、径や長さによって重さが変わります。音響・演奏感について報告されている違いや試奏条件は、[材質別の比較](./endpins-materials.md)を参照してください。
 
 ## メーカー・ブランド比較表
 
@@ -36,13 +36,26 @@ Stahlhammerは[販売情報で確認した候補](#stahlhammer)に分けて記�
 
 ### MITSUKE / 見附精機工業 {#mitsuke}
 
-[見附精機工業の公式ショップ](https://www.vcyoyo-mitsuke.jp/shopbrand/009/O/)には、真鍮・チタン・カーボンの棒と、これらにタングステンなどを組み合わせた製品があり、8mm・10mmから比較できます。MITSUKEの製品名である[Triple Brillante](https://www.vcyoyo-mitsuke.jp/shopdetail/009000000008/009/O/page1/recommend/)は中心からタングステン・チタン・真鍮の3層です。[Quartet](https://www.vcyoyo-mitsuke.jp/shopdetail/009000000026/009/O/page1/recommend/)は先端側がその3材、後部がカーボン・真鍮という構成です。
+[見附精機工業の公式ショップ](https://www.vcyoyo-mitsuke.jp/shopbrand/009/O/)には、真鍮・チタン・カーボンの棒と、これらにタングステンなどを組み合わせた製品があり、8mm・10mmから比較できます。
+
+次の2製品では、素材の組み合わせと配置を比べます。
+
+- [Triple Brillante](https://www.vcyoyo-mitsuke.jp/shopdetail/009000000008/009/O/page1/recommend/)は中心からタングステン・チタン・真鍮の3層です。
+- [Quartet](https://www.vcyoyo-mitsuke.jp/shopdetail/009000000026/009/O/page1/recommend/)は先端側がその3材、後部がカーボン・真鍮という構成です。
 
 棒の交換候補を探すときは、材質名に加えて先端まで同じ材質か、既存ソケットに合う径かを確認します。Quartetの公称値は50cmで8mmが約140g、10mmが約255gです。径・長さが違う製品同士では重量も変わるため、注文する仕様で照合してください。両製品の音響評価は[材質別記事のMitsuke複合製品](./endpins-materials.md#composites)にまとめています。
 
 ### BENDER {#bender}
 
-[販売元FiedlerのBENDER棒のページ](https://www.fiedler-cases.de/bender-endpin-for-cello)では、製造者をBender Marinetechnikと記載し、棒をソケットなしで販売しています。掲載仕様は10mm・約60cmで、アルミ中空約100g、カーボン中空約60g、チタン中空約90g、チタンソリッド約200g、真鍮ソリッド約390gです。重量は棒と先端の値で、一式の値ではありません。チタンソリッドはチタン先端、他の4種はステンレス先端です。
+[販売元FiedlerのBENDER棒のページ](https://www.fiedler-cases.de/bender-endpin-for-cello)では、製造者をBender Marinetechnikと記載し、棒をソケットなしで販売しています。以下は径10mm、長さ約60cmの棒に先端を含めた重量です。チタンは同じ材質でも、中空とソリッドで約110gの差があります。
+
+| 材質 | 構造 | 重量（約） | 先端 |
+| --- | --- | --- | --- |
+| アルミ | 中空 | 100g | ステンレス |
+| カーボン | 中空 | 60g | ステンレス |
+| チタン | 中空 | 90g | ステンレス |
+| チタン | ソリッド | 200g | チタン |
+| 真鍮 | ソリッド | 390g | ステンレス |
 
 [別売のBENDERソケット](https://www.fiedler-cases.de/bender-end-button-for-cello-endpin)はアルミ製で、大きなコレットナットで棒を全周から締め付けます。楽器への差し込み部には細かなねじがあり、一般的な押し込み式ソケットと取り付け条件が異なります。ソケットごと見直す場合は、[販売元が案内する弦楽器製作者による取り付け](https://www.fiedler-cases.de/instrument-endpins)を前提に工房へ相談してください。Fiedlerが販売していても、BENDERとFIEDLER名義の製品は分けて比較します。
 
@@ -66,15 +79,23 @@ Stahlhammerは[販売情報で確認した候補](#stahlhammer)に分けて記�
 
 ### GEWA {#gewa}
 
-[公式一覧](https://gewastrings.com/en/products?categoryEntityId=21326)には、Standard、カーボン、Resonant、Arc、Solipinなどが掲載されています。[Standardの10mm・52cm](https://gewastrings.com/en/product/gewa-cello-end-pin-standard-52cm-o10mm/418)は金属棒と黒檀ソケット、[カーボン10mm・60cm](https://gewastrings.com/en/product/gewa-cello-end-pin-60cm-o10mm-carbon-fibre/436)は交換式クローム先端を持つ製品です。径が同じでもソケットのテーパー寸法を照合します。
+[公式一覧](https://gewastrings.com/en/products?categoryEntityId=21326)に掲載されたGEWAの製品から、棒の径が10mmの例を挙げます。同じカタログのULSAとStahlhammerは別ブランドです。棒の径が同じでも、ソケットのテーパー寸法は個別に確認してください。
 
-[Resonant](https://gewastrings.com/en/product/gewa-cello-end-pin-resonant/26248)は10mmカーボン棒に4mmの穴を設け、ポリアミド製ソケットを組み合わせた製品で、40・50・60cmの選択肢があります。[Arc](https://gewastrings.com/en/product/gewa-cello-end-pin-arc-61cm-o10mm-carbon-fibre/437)は10mm・61cmのカーボン棒と樹脂製ソケットです。[Solipinの棒単体](https://gewastrings.com/en/product/gewa-cello-end-pin-rod-solipin/18138)はチタン芯・真鍮外層の10mm・50cmで、[タングステン芯の別モデル](https://gewastrings.com/en/product/gewa-cello-end-pin-solipin-tungsten-core/26125)もあります。これらはGEWAの製品名であり、同じカタログにあるULSAやStahlhammerとは分けます。
+- [Standardの10mm・52cm](https://gewastrings.com/en/product/gewa-cello-end-pin-standard-52cm-o10mm/418)は金属棒と黒檀ソケットを組み合わせた製品です。
+- [カーボン10mm・60cm](https://gewastrings.com/en/product/gewa-cello-end-pin-60cm-o10mm-carbon-fibre/436)は交換式クローム先端を持つ製品です。
+- [Resonant](https://gewastrings.com/en/product/gewa-cello-end-pin-resonant/26248)は10mmカーボン棒に4mmの穴を設け、ポリアミド製ソケットを組み合わせた製品で、40・50・60cmの選択肢があります。
+- [Arc](https://gewastrings.com/en/product/gewa-cello-end-pin-arc-61cm-o10mm-carbon-fibre/437)は10mm・61cmのカーボン棒と樹脂製ソケットです。
+- [Solipinの棒単体](https://gewastrings.com/en/product/gewa-cello-end-pin-rod-solipin/18138)はチタン芯・真鍮外層の10mm・50cmで、[タングステン芯の別モデル](https://gewastrings.com/en/product/gewa-cello-end-pin-solipin-tungsten-core/26125)もあります。
 
 ### ULSA {#ulsa}
 
-[Ullsperger Musikzubehoerの公式製品情報](https://www.ulsamusic.com/unsere-produkte/cellostachel/)では、ULSAのUSA、Solitär、Rohr、L-Modell、Knickなどを掲載しています。カーボン、チタン、金属中空棒などを木部・金具と組み合わせて選べる点が比較対象になります。USAやSolitärには52・62cmの選択肢があり、USAのチタンには10mmと軽量8mmが掲載されています。シリーズ名のUSAを生産国の表示として読まないよう注意してください。
+[Ullsperger Musikzubehoerの公式製品情報](https://www.ulsamusic.com/unsere-produkte/cellostachel/)では、棒の材質に加え、木部や金具の組み合わせを選べます。USAはシリーズ名です。
 
-Rohrには硬化鋼先端や交換式ねじ込み先端の仕様があり、Knickは角度付きの伸縮管を使う特殊型です。カーボンの中空／ソリッド、Knickの角度・可動範囲・重量など、この公式ページだけで確定できない仕様は問い合わせます。木部と棒径、取り付け、収納方法を製品番号で確認してください。
+- **USA・Solitär**には長さ52cmと62cmがあります。USAのチタン製には径10mmと軽量の8mmがあります。
+- **Rohr**には硬化鋼の先端や、ねじ込み式で交換できる先端があります。
+- **Knick**は角度の付いた伸縮管を使うモデルです。
+
+カーボン棒が中空かソリッドか、Knickの角度や可動範囲、重量は公式ページだけでは特定できません。製品番号を伝え、木部の仕様、棒の径、取り付け方や収納方法とあわせて問い合わせてください。
 
 ### Glasser {#glasser}
 
